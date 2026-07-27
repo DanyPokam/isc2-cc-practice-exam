@@ -1,0 +1,1887 @@
+[
+  {
+    "id": 1,
+    "domain": "D4",
+    "question": "A company is experiencing a problem where users trying to access its website are unknowingly redirected to a different site, even though they typed the correct address. Which of the following security measures would be MOST effective in preventing similar incidents in the future?",
+    "options": [
+      "DNSSEC",
+      "HTTPS",
+      "IPSec",
+      "TLS/SSL"
+    ],
+    "answer": 0,
+    "explanation": "The scenario describes a DNS Hijacking or DNS Cache Poisoning attack. DNSSEC directly counters this by adding cryptographic signatures to DNS records, allowing resolvers to verify authenticity and detect tampering. HTTPS/TLS/SSL protect data in transit once a connection is established but don't prevent DNS poisoning. IPSec operates at the IP layer and doesn't validate DNS record integrity."
+  },
+  {
+    "id": 2,
+    "domain": "D4",
+    "question": "Which of the following is NOT a protocol of the OSI Level 3?",
+    "options": [
+      "IGMP",
+      "IP",
+      "SNMP",
+      "ICMP"
+    ],
+    "answer": 2,
+    "explanation": "SNMP (Simple Network Management Protocol) operates at Layer 7 (Application Layer) — it is used for network device monitoring and management, not routing. IP, ICMP, and IGMP all operate at Layer 3 (Network Layer). ICMP is used for diagnostics (ping, traceroute), IP handles addressing and routing, and IGMP manages multicast groups."
+  },
+  {
+    "id": 3,
+    "domain": "D3",
+    "question": "Your organization has identified a vulnerability where attackers are able to use precomputed hash tables (rainbow tables) to crack hashed passwords. Which technique should you implement to mitigate this problem by ensuring that even identical passwords do not produce the same hash?",
+    "options": [
+      "Implementing symmetric key encryption on the hash values",
+      "Salting the passwords before hashing",
+      "Using a longer and more complex hash function",
+      "Applying strong hashing algorithm such as SHA and MD5"
+    ],
+    "answer": 1,
+    "explanation": "A salt is a unique random value added to each password before hashing. Even if two users have the same password, the resulting hashes will be completely different, rendering rainbow tables useless. MD5 is broken and obsolete. Modern best practices: bcrypt, scrypt, or Argon2 (all include built-in salting)."
+  },
+  {
+    "id": 4,
+    "domain": "D1",
+    "question": "Which of the following is an appropriate risk response when the identified risk exceeds the organizational risk tolerance?",
+    "options": [
+      "Risk Acceptance",
+      "Risk Assessment",
+      "Risk Mitigation",
+      "Risk Avoidance"
+    ],
+    "answer": 2,
+    "explanation": "When risk exceeds tolerance, the organization must act to reduce it. Risk Mitigation implements controls to bring the risk within acceptable limits. Risk Acceptance is used when risk is within tolerance. Risk Assessment is an evaluation process, not a response. Risk Avoidance is a radical last resort."
+  },
+  {
+    "id": 5,
+    "domain": "D2",
+    "question": "A retail store has a warehouse facility located in a flood-prone area. The warehouse is critical to their supply chain operations. Which of the following should the retail store implement to minimize flooding impact?",
+    "options": [
+      "Increase warehouse security personnel",
+      "Install appropriate water barriers and pumps",
+      "Store goods on the top shelves only",
+      "Implement electronic inventory tracking"
+    ],
+    "answer": 1,
+    "explanation": "Water barriers (flood gates, berms) prevent water from entering, and pumps remove water that does penetrate — directly reducing the impact of flooding. Security personnel address human threats. Storing goods on top shelves is a partial measure. Electronic inventory tracking helps track losses after the fact but doesn't prevent flood damage."
+  },
+  {
+    "id": 6,
+    "domain": "D5",
+    "question": "Malicious emails that aim to attack company executives are an example of:",
+    "options": [
+      "Whaling",
+      "Trojans",
+      "Phishing",
+      "Rootkits"
+    ],
+    "answer": 0,
+    "explanation": "Whaling is a highly targeted phishing attack aimed exclusively at C-Level executives (CEO, CFO, VP). Phishing is too generic (targets everyone). Trojans are malware disguised as legitimate software. Rootkits hide malware presence in the system."
+  },
+  {
+    "id": 7,
+    "domain": "D2",
+    "question": "Which of the following is the PRIMARY objective of a Disaster Recovery Plan?",
+    "options": [
+      "Outline a safe escape procedure for the organization's personnel",
+      "Maintain crucial company operations in the event of a disaster",
+      "Restore company operation to the last-known reliable operation state",
+      "Communicate to the responsible entities the damage caused to operations"
+    ],
+    "answer": 2,
+    "explanation": "The DRP's primary objective is to restore IT systems and operations after a disaster. Option A describes an Emergency Response Plan. Option B describes the BCP which maintains operations DURING a disaster. Option D describes a Crisis Communication Plan. Key distinction: BCP = maintain operations DURING; DRP = restore systems AFTER."
+  },
+  {
+    "id": 8,
+    "domain": "D5",
+    "question": "Which of these is NOT a change management component?",
+    "options": [
+      "Approval",
+      "Rollback",
+      "Governance",
+      "RFC"
+    ],
+    "answer": 2,
+    "explanation": "Governance is an organizational management concept covering strategic direction — it is NOT a specific change management component. RFC (Request for Change) is the triggering document. Approval is the formal validation by the CAB. Rollback is the plan to revert if the change fails."
+  },
+  {
+    "id": 9,
+    "domain": "D1",
+    "question": "Which type of key can be used to both encrypt and decrypt the same message?",
+    "options": [
+      "A symmetric key",
+      "A private key",
+      "An asymmetric key",
+      "A public key"
+    ],
+    "answer": 0,
+    "explanation": "A symmetric key is a single shared key used for both encryption and decryption. Asymmetric cryptography uses two different keys: a public key to encrypt and a private key to decrypt. Examples of symmetric algorithms: AES (current standard), DES (obsolete), 3DES (deprecated)."
+  },
+  {
+    "id": 10,
+    "domain": "D2",
+    "question": "Which of these has the PRIMARY objective of identifying and prioritizing critical business processes?",
+    "options": [
+      "Business Continuity Plan",
+      "Business Impact Plan",
+      "Business Impact Analysis",
+      "Disaster Recovery Plan"
+    ],
+    "answer": 2,
+    "explanation": "The BIA's primary objective is to identify and prioritize critical business processes and assess the impact of their interruption. It produces key metrics: RTO, RPO, and MTD. The BCP uses BIA results to plan continuity. 'Business Impact Plan' does not exist as a standard term. The BIA always comes FIRST, before BCP and DRP."
+  },
+  {
+    "id": 11,
+    "domain": "D1",
+    "question": "In the context of cybersecurity, typical threat actors include which of the following?",
+    "options": [
+      "Insiders (deliberately, by human error, or by gross incompetence)",
+      "Outside individuals or informal groups (planned or opportunistic)",
+      "Technology (such as free-running bots and artificial intelligence)",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "All three categories are recognized threat actors: Insiders (employees with legitimate access who act maliciously or negligently), Outsiders (external attackers), and Technology (autonomous bots, AI-powered malware). Together they represent the full spectrum of modern threats."
+  },
+  {
+    "id": 12,
+    "domain": "D1",
+    "question": "A CISO documented a policy that establishes the acceptable use of cloud environments for all staff. This is an example of:",
+    "options": [
+      "Technical control",
+      "Physical control",
+      "Cloud control",
+      "Management/Administrative control"
+    ],
+    "answer": 3,
+    "explanation": "A documented policy establishing acceptable use is an administrative/management control — it defines rules and expected behaviors without involving technology or physical barriers. 'Cloud control' does not exist as an official category. Technical controls implement the policy (firewalls, DLP). Physical controls protect physical access."
+  },
+  {
+    "id": 13,
+    "domain": "D4",
+    "question": "Which is an approach to networking that uses software-based controllers or APIs to communicate with underlying hardware infrastructure and direct traffic on a network?",
+    "options": [
+      "VLAN",
+      "SDN",
+      "VPN",
+      "SAN"
+    ],
+    "answer": 1,
+    "explanation": "SDN (Software-Defined Networking) separates the Control Plane (software-based controller making routing decisions) from the Data Plane (hardware executing those decisions). APIs allow applications to programmatically control network behavior. VLAN is network segmentation. VPN is a secure tunnel. SAN is a storage network."
+  },
+  {
+    "id": 14,
+    "domain": "D1",
+    "question": "The IT team at XYZ Corp is identifying potential threats to their network, assessing their impact, and planning how to respond. What is the IT team engaged in?",
+    "options": [
+      "Risk Management",
+      "Incident Response",
+      "Asset Management",
+      "Compliance Management"
+    ],
+    "answer": 0,
+    "explanation": "The three activities — identifying threats, assessing their impact, and planning responses — are exactly the Risk Management process (Identification → Assessment → Response → Monitoring). Incident Response is reactive. The key word 'potential threats' signals a proactive, preventive process = Risk Management."
+  },
+  {
+    "id": 15,
+    "domain": "D3",
+    "question": "A company installs visible security cameras and warning signs around its premises to discourage unauthorized access. Which type of access control does this scenario describe?",
+    "options": [
+      "Deterrent Access Control",
+      "Preventive Access Control",
+      "Corrective Access Control",
+      "Detective Access Control"
+    ],
+    "answer": 0,
+    "explanation": "The key word is 'discourage' — the goal is to psychologically deter potential intruders. Visible cameras and signs don't physically block access. Preventive controls physically block access (locks, fences). Detective controls identify and record incidents (hidden cameras, IDS). Key rule: visible cameras = Deterrent; hidden cameras = Detective."
+  },
+  {
+    "id": 16,
+    "domain": "D3",
+    "question": "A company employs mantraps at the entrance to their high-security data center. This physical access control measure is primarily aimed at:",
+    "options": [
+      "Preventing tailgating",
+      "Detecting motion within the data center",
+      "Restricting access based on time of day",
+      "Alerting security personnel in case of an intrusion"
+    ],
+    "answer": 0,
+    "explanation": "A mantrap is a double-door security system where the first door must close completely before the second opens, ensuring only one person passes at a time. Its PRIMARY purpose is to prevent tailgating. Tailgating = following without consent; Piggybacking = following with the employee's knowledge. Mantraps = Physical + Preventive control."
+  },
+  {
+    "id": 17,
+    "domain": "D1",
+    "question": "An organization decides to share the financial impact of potential data breaches with a third party. This strategy is an example of:",
+    "options": [
+      "Risk Avoidance",
+      "Risk Acceptance",
+      "Risk Transfer",
+      "Risk Mitigation"
+    ],
+    "answer": 2,
+    "explanation": "Risk Transfer involves sharing the financial burden of a risk with a third party (cyber insurance, contractual liability). Risk Avoidance would stop the activity entirely. Risk Acceptance continues without action. Risk Mitigation adds technical controls. Important: Risk Transfer does NOT eliminate the risk itself — it only shifts the financial responsibility."
+  },
+  {
+    "id": 18,
+    "domain": "D2",
+    "question": "In the event of a major earthquake, what should be the immediate priority?",
+    "options": [
+      "Ensuring the safety of individuals",
+      "Activating the disaster recovery plan for systems",
+      "Assessing the physical damage to infrastructure",
+      "Implementing additional security measures"
+    ],
+    "answer": 0,
+    "explanation": "Human life is ALWAYS the absolute first priority in any disaster scenario. The order of priorities: 1) Life safety, 2) Damage assessment, 3) BCP activation, 4) DRP activation. This aligns with ISC2 Code of Ethics Canon 1: 'Protect society, the common good.' People First — Systems Second."
+  },
+  {
+    "id": 19,
+    "domain": "D4",
+    "question": "Which of the following network devices is primarily used to forward data packets between different computer networks, creating an internetwork?",
+    "options": [
+      "Firewall",
+      "Router",
+      "Switch",
+      "Access Point"
+    ],
+    "answer": 1,
+    "explanation": "A Router operates at Layer 3 (Network Layer) and forwards packets between different networks using IP addresses and routing tables. A Switch connects devices within the SAME network (Layer 2). A Firewall filters traffic based on security rules. Key distinction: Router = between different networks; Switch = within the same network."
+  },
+  {
+    "id": 20,
+    "domain": "D1",
+    "question": "Which type of threat actor is characterized by having legitimate access to an organization's systems but misuses that access for malicious purposes?",
+    "options": [
+      "Nation-State Actor",
+      "Insider",
+      "Hacktivist",
+      "Script Kiddie"
+    ],
+    "answer": 1,
+    "explanation": "An Insider Threat has legitimate access to systems and misuses it maliciously, negligently, or accidentally. Insiders are among the most dangerous threats because they bypass external security perimeters. Nation-State, Hacktivist, and Script Kiddie are all external attackers without legitimate access. Key indicator: 'legitimate access' + 'misuses' = always Insider."
+  },
+  {
+    "id": 21,
+    "domain": "D1",
+    "question": "As a cybersecurity analyst, you discover a known vulnerability in a web application. What term is used to describe the act of taking advantage of this vulnerability?",
+    "options": [
+      "Vulnerability",
+      "Threat",
+      "Exploit",
+      "Risk"
+    ],
+    "answer": 2,
+    "explanation": "An Exploit is the act or code used to take advantage of a vulnerability. Chain: Vulnerability (the weakness exists) → Exploit (attacker uses it) → Impact. A Vulnerability is the weakness itself. A Threat is the potential source of harm. Risk = Likelihood × Impact. Key indicator: 'act of taking advantage' = always Exploit."
+  },
+  {
+    "id": 22,
+    "domain": "D1",
+    "question": "You are a cybersecurity analyst tasked with performing a vulnerability assessment. Which of the following will you primarily focus on?",
+    "options": [
+      "Identifying and documenting security weaknesses",
+      "Training employees on security best practices",
+      "Implementing encryption for data at rest",
+      "Monitoring network traffic for suspicious activity"
+    ],
+    "answer": 0,
+    "explanation": "A Vulnerability Assessment's primary objective is to identify, document, and prioritize security weaknesses. It does NOT fix them — remediation comes after. Employee training = Security Awareness. Implementing encryption = Security Control Implementation. Network monitoring = IDS/Network Monitoring."
+  },
+  {
+    "id": 23,
+    "domain": "D1",
+    "question": "What does the term 'Governance' refer to in an organizational context?",
+    "options": [
+      "The process of managing day-to-day operations",
+      "The system of rules, practices, and processes by which an organization is directed and controlled",
+      "The implementation of technical security controls",
+      "The monitoring and assessment of security controls to ensure compliance"
+    ],
+    "answer": 1,
+    "explanation": "Governance is the strategic-level framework of rules, practices, and processes that directs and controls an organization. It answers: Who decides? How? With what accountability? Management handles day-to-day operations. GRC = Governance + Risk + Compliance. Governance operates at Board/C-Level."
+  },
+  {
+    "id": 24,
+    "domain": "D3",
+    "question": "Implementing multi-factor authentication (MFA) to secure access to systems falls under which category of security controls?",
+    "options": [
+      "Physical Controls",
+      "Administrative Controls",
+      "Technical Controls",
+      "Operational Controls"
+    ],
+    "answer": 2,
+    "explanation": "MFA is implemented via technology (software/hardware authentication mechanisms) — it is a Technical Control. The POLICY mandating MFA use = Administrative Control. MFA uses 3 factors: Knowledge (password), Possession (token/phone), Inherence (biometrics)."
+  },
+  {
+    "id": 25,
+    "domain": "D1",
+    "question": "A cybersecurity consultant is hired to assess the value of proprietary software, customer databases, and brand reputation. What is the consultant evaluating?",
+    "options": [
+      "Threats",
+      "Vulnerabilities",
+      "Assets",
+      "Risks"
+    ],
+    "answer": 2,
+    "explanation": "Assets are resources that have value to an organization and require protection. Proprietary software = intellectual asset; customer databases = informational asset; brand reputation = intangible asset. Key indicator: 'assess the value' = always Assets. Asset valuation is the FIRST step in risk management."
+  },
+  {
+    "id": 26,
+    "domain": "D3",
+    "question": "A company installs a perimeter fence equipped with motion detectors and alarms to protect its facility from unauthorized access. This access control method primarily falls under:",
+    "options": [
+      "Logical access control",
+      "Physical access control",
+      "Technical access control",
+      "Administrative access control"
+    ],
+    "answer": 1,
+    "explanation": "A perimeter fence, motion detectors, and alarms are tangible, physical elements protecting a real-world space. Physical access controls protect people and physical infrastructure. Logical/Technical controls protect digital systems. Key indicators: 'fence', 'motion detectors', 'alarms' = always Physical."
+  },
+  {
+    "id": 27,
+    "domain": "D1",
+    "question": "What does the term 'Risk Tolerance' refer to in cybersecurity?",
+    "options": [
+      "The level of risk an entity is willing to assume in order to achieve a potential desired result",
+      "The level of risk associated with a specific vulnerability or threat",
+      "The process of assessing and mitigating risks in an organization",
+      "The likelihood of a risk event occurring and its potential impact"
+    ],
+    "answer": 0,
+    "explanation": "Risk Tolerance is the level of risk an organization is willing to accept to achieve its objectives. Decision rule: Risk below tolerance → Accept; Risk above tolerance → Action required. Risk Tolerance is set by Board/C-Level, not operational teams. It varies by sector: banks (low), tech startups (high)."
+  },
+  {
+    "id": 28,
+    "domain": "D2",
+    "question": "In the Incident Response Plan, which phase involves learning from the incident to improve the existing plan?",
+    "options": [
+      "Preparation",
+      "Detection and Analysis",
+      "Containment",
+      "Post-Incident Activity"
+    ],
+    "answer": 3,
+    "explanation": "Post-Incident Activity (also called Lessons Learned) is the final phase of the IR cycle. NIST IR cycle: Preparation → Detection & Analysis → Containment → Eradication → Recovery → Post-Incident Activity. This phase produces root cause analysis, updated procedures, and metrics (MTTD, MTTR). Lessons feed back into Preparation."
+  },
+  {
+    "id": 29,
+    "domain": "D1",
+    "question": "What is the primary purpose of a digital signature in cryptography?",
+    "options": [
+      "To encrypt data for secure transmission",
+      "To provide non-repudiation and verify the integrity of a message",
+      "To generate random keys for encryption",
+      "To authenticate users for system access"
+    ],
+    "answer": 1,
+    "explanation": "Digital signatures provide: Non-repudiation (sender cannot deny signing) and Integrity (hash detects any message modification). They do NOT provide Confidentiality. Process: Sender signs with PRIVATE key → Receiver verifies with PUBLIC key. Key distinction: Encryption uses recipient's PUBLIC key; Signature uses sender's PRIVATE key."
+  },
+  {
+    "id": 30,
+    "domain": "D1",
+    "question": "Which organization is a private non-profit that develops and promotes voluntary Internet standards, particularly the TCP/IP protocol suite?",
+    "options": [
+      "National Institute of Standards and Technology (NIST)",
+      "Internet Engineering Task Force (IETF)",
+      "Institute of Electrical and Electronics Engineers (IEEE)",
+      "International Organization for Standardization (ISO)"
+    ],
+    "answer": 1,
+    "explanation": "The IETF develops voluntary Internet standards, particularly the TCP/IP protocol suite, published as RFCs. NIST is a US government agency (not private/non-profit). IEEE focuses on electrical/electronics standards (Wi-Fi 802.11, Ethernet 802.3). ISO is an intergovernmental organization. Key IETF RFCs: RFC 791 (IP), RFC 793 (TCP), RFC 8446 (TLS 1.3)."
+  },
+  {
+    "id": 31,
+    "domain": "D1",
+    "question": "Your organization's primary data center is in an area prone to earthquakes. In the context of BC/DR planning, which of the following best describes the nature of an earthquake?",
+    "options": [
+      "Vulnerability",
+      "Threat",
+      "Impact",
+      "Zero Day"
+    ],
+    "answer": 1,
+    "explanation": "An earthquake is an external event that COULD cause harm — this is the definition of a Threat. The datacenter's LOCATION in an earthquake-prone area = Vulnerability (internal weakness). The actual damage if it occurs = Impact. In this scenario: Threat = earthquake; Vulnerability = datacenter location; Risk = probability × impact."
+  },
+  {
+    "id": 32,
+    "domain": "D2",
+    "question": "As the new head of cybersecurity, you are tasked with preparing a Business Impact Analysis (BIA). What is its primary purpose?",
+    "options": [
+      "To identify and document potential risks and threats",
+      "To assess the impact of interruptions to critical business operations and identify recovery requirements",
+      "To develop and implement a cybersecurity incident response plan",
+      "To assess compliance with industry regulations and standards"
+    ],
+    "answer": 1,
+    "explanation": "The BIA's primary purpose is to assess the impact of interruptions on critical business operations AND identify recovery requirements (RTO, RPO, MTD). It comes FIRST, before BCP and DRP. The BIA answers: 'What happens if X process stops, and how fast must we recover?'"
+  },
+  {
+    "id": 33,
+    "domain": "D4",
+    "question": "Which network diagnostic tool is used to test the reachability of a host and measure the round-trip time for messages sent from the originating host to a destination?",
+    "options": [
+      "Traceroute",
+      "Ping",
+      "Nslookup",
+      "Netstat"
+    ],
+    "answer": 1,
+    "explanation": "Ping uses ICMP Echo Request/Reply to test host reachability and measure RTT (Round-Trip Time). Traceroute shows the complete path hop-by-hop. Nslookup resolves DNS names to IP addresses. Netstat displays active network connections. Key distinction: Ping = total RTT to destination; Traceroute = each hop path + time."
+  },
+  {
+    "id": 34,
+    "domain": "D2",
+    "question": "In a Disaster Recovery plan, which component defines the maximum tolerable data loss in the event of a system failure?",
+    "options": [
+      "Business Impact Analysis (BIA)",
+      "Recovery Time Objective (RTO)",
+      "Recovery Point Objective (RPO)",
+      "Incident Response Plan (IRP)"
+    ],
+    "answer": 2,
+    "explanation": "RPO defines the maximum amount of data loss acceptable — expressed as a time period (e.g., RPO = 1 hour means backups must occur at least hourly). RTO defines the maximum time to restore operations. MTD is the absolute maximum downtime tolerable. Key indicator: 'maximum tolerable data loss' = always RPO."
+  },
+  {
+    "id": 35,
+    "domain": "D1",
+    "question": "You decided to rank risks based on their likelihood and potential impact but without assigning exact numerical values. Which type of risk analysis are you conducting?",
+    "options": [
+      "Qualitative risk analysis",
+      "Quantitative risk analysis",
+      "Financial risk analysis",
+      "Strategic risk analysis"
+    ],
+    "answer": 0,
+    "explanation": "Qualitative risk analysis prioritizes risks using subjective descriptors (Low/Medium/High) without exact numbers. Quantitative uses precise numerical values (SLE × ARO = ALE, dollar amounts). The absence of 'exact numerical values' is the key indicator for Qualitative."
+  },
+  {
+    "id": 36,
+    "domain": "D3",
+    "question": "An IT administrator is setting permissions for folders on the company server. Which of the following is considered an 'Object'?",
+    "options": [
+      "The IT administrator",
+      "The permissions being set",
+      "The folders on the server",
+      "The server management software"
+    ],
+    "answer": 2,
+    "explanation": "In access control: Object = the protected resource being accessed (folders, files, databases). Subject = the entity that requests access (user, admin, process). The formula is: Subject → Action → Object. The IT administrator is the SUBJECT; the folders are the OBJECT."
+  },
+  {
+    "id": 37,
+    "domain": "D5",
+    "question": "Which of the following processes ensures that all changes to a system or application are introduced in a controlled and coordinated manner?",
+    "options": [
+      "Incident Response",
+      "Change Control",
+      "Vulnerability Assessment",
+      "Risk Management"
+    ],
+    "answer": 1,
+    "explanation": "Change Control ensures all system changes are introduced through formal processes: RFC → Impact evaluation → CAB approval → Planning → Testing → Implementation → Verification → Rollback. Key indicators: 'controlled' + 'coordinated' + 'changes to system' = always Change Control."
+  },
+  {
+    "id": 38,
+    "domain": "D1",
+    "question": "After implementing all possible security measures, the remaining risk that cannot be completely eliminated is referred to as what?",
+    "options": [
+      "Inherent Risk",
+      "Transferred Risk",
+      "Residual Risk",
+      "Accepted Risk"
+    ],
+    "answer": 2,
+    "explanation": "Residual Risk = Inherent Risk - Effect of Controls. It is the risk remaining AFTER all security measures are applied. Zero risk is impossible. Inherent Risk = raw risk BEFORE any controls. Key indicators: 'remaining after implementing security measures' + 'cannot be eliminated' = always Residual Risk."
+  },
+  {
+    "id": 39,
+    "domain": "D1",
+    "question": "Which of the following best describes a hash function in the context of cybersecurity?",
+    "options": [
+      "A process that encrypts data using a symmetric key",
+      "A function that transforms input data into a unique, fixed-size string of characters",
+      "A function that converts input data into a fixed-size string of characters, typically for ensuring data integrity",
+      "A technique that decrypts data using an asymmetric key"
+    ],
+    "answer": 2,
+    "explanation": "Option C is most accurate: it includes the PRIMARY PURPOSE (data integrity) and avoids the word 'unique' (hash collisions are possible). Hash functions are irreversible, produce fixed-size output, and are used for integrity verification and password storage. SHA-256 is the current standard. MD5 and SHA-1 are obsolete."
+  },
+  {
+    "id": 40,
+    "domain": "D5",
+    "question": "Which of the following is a suitable scenario for using degaussing as a data destruction method?",
+    "options": [
+      "Securely erasing data from a solid-state drive (SSD)",
+      "Permanently deleting files from a cloud storage service",
+      "Disposing of old magnetic tape backups",
+      "Cleaning up unused data partitions on a hard drive"
+    ],
+    "answer": 2,
+    "explanation": "Degaussing uses a powerful magnetic field to permanently destroy data on MAGNETIC media only. Magnetic tape = magnetic medium → degaussing works. SSDs use flash memory (electronic, not magnetic) → degaussing is INEFFECTIVE. For SSDs: use Cryptographic Erasure or Physical Destruction."
+  },
+  {
+    "id": 41,
+    "domain": "D3",
+    "question": "Employees have more system permissions than their roles require, due to temporary assignments or promotions that have since ended. What is the term for this situation?",
+    "options": [
+      "Privilege Escalation",
+      "Access Aggregation",
+      "Privilege Creep",
+      "Permission Inflation"
+    ],
+    "answer": 2,
+    "explanation": "Privilege creep occurs when an employee accumulates more privileges than necessary over time, often due to changes in role or temporary assignments that aren't revoked when no longer needed. Privilege escalation = gaining elevated access through exploitation. Countermeasure: regular access reviews and immediate deprovisioning."
+  },
+  {
+    "id": 42,
+    "domain": "D3",
+    "question": "Which of the following is an example of behavioral biometrics?",
+    "options": [
+      "Facial recognition",
+      "Fingerprint scanning",
+      "Keyboard dynamics",
+      "Iris scanning"
+    ],
+    "answer": 2,
+    "explanation": "Behavioral biometrics measure HOW a person does something. Keyboard dynamics (keystroke dynamics) measures typing rhythm, speed, and timing — unique to each individual. Facial recognition, fingerprint scanning, and iris scanning are all PHYSIOLOGICAL biometrics (physical body characteristics). Other behavioral examples: gait analysis, mouse movement."
+  },
+  {
+    "id": 43,
+    "domain": "D3",
+    "question": "Two employees bypassed the Two-Person Integrity control by combining their individual pieces of required access. Which term best describes this scenario?",
+    "options": [
+      "Privilege Escalation",
+      "Collusion",
+      "Impersonation",
+      "Access Control Bypass"
+    ],
+    "answer": 1,
+    "explanation": "Collusion is the secret, deliberate cooperation between two or more individuals to commit fraud or bypass security controls. Countermeasures: Job Rotation, Mandatory Vacation, Audit Logs, Whistleblower policies. Privilege Escalation = 1 actor gaining higher access; Impersonation = using someone else's identity."
+  },
+  {
+    "id": 44,
+    "domain": "D3",
+    "question": "Why is proper provisioning and deprovisioning important in user account management?",
+    "options": [
+      "To ensure that users have access to the internet",
+      "To comply with software licensing agreements",
+      "To maintain security by granting and revoking access appropriately",
+      "To improve the speed of network connections"
+    ],
+    "answer": 2,
+    "explanation": "Provisioning grants appropriate access when users join; deprovisioning immediately revokes access when no longer needed. Failure risks: orphaned accounts, privilege creep, former employees retaining access. Best practices: Immediate deprovisioning on departure, RBAC for automated access management, regular access reviews."
+  },
+  {
+    "id": 45,
+    "domain": "D5",
+    "question": "A company performs regular vulnerability assessments and penetration tests to identify and mitigate potential security weaknesses. What type of security control is this?",
+    "options": [
+      "Logical Control",
+      "Physical Control",
+      "Administrative Control",
+      "Operational Control"
+    ],
+    "answer": 3,
+    "explanation": "Regular, recurring security activities (vulnerability assessments and penetration tests) are Operational Controls — processes performed periodically by security teams. The POLICY mandating these tests = Administrative Control. The scanning tools = Technical/Logical Controls. Key indicator: 'performs regular' + recurring security activity = always Operational Control."
+  },
+  {
+    "id": 46,
+    "domain": "D1",
+    "question": "Who is primarily responsible for publishing and signing cybersecurity policies within an organization?",
+    "options": [
+      "Human resources",
+      "IT administrators",
+      "Senior management",
+      "Security professionals"
+    ],
+    "answer": 2,
+    "explanation": "Senior Management (CEO, CISO, Board) must sign and publish cybersecurity policies because they represent strategic organizational decisions requiring executive authority. Security professionals DRAFT policies; IT admins IMPLEMENT them; HR helps ENFORCE them. Key concept: 'Tone at the Top' — a policy without executive backing cannot be effectively enforced."
+  },
+  {
+    "id": 47,
+    "domain": "D5",
+    "question": "When a cyber attacker pretends to be someone else to trick people into giving away private information, what is this kind of attack called?",
+    "options": [
+      "Spoofing",
+      "Pretexting",
+      "Pharming",
+      "Vishing"
+    ],
+    "answer": 1,
+    "explanation": "Pretexting involves creating a fictional scenario and assuming a false identity to manipulate a person into revealing private information. Spoofing falsifies TECHNICAL addresses (IP, MAC, email) to deceive SYSTEMS. Pharming redirects DNS traffic to fake websites. Vishing is phishing via VOICE. Key indicator: 'pretends to be someone else' + 'trick people' = always Pretexting."
+  },
+  {
+    "id": 48,
+    "domain": "D5",
+    "question": "Which type of fire suppression system is commonly used in data centers to minimize water damage to sensitive electronic equipment?",
+    "options": [
+      "Gas-based fire suppression system",
+      "Water-based fire suppression system",
+      "Foam-based fire suppression system",
+      "Powder-based fire suppression system"
+    ],
+    "answer": 0,
+    "explanation": "Gas-based systems (FM-200, Inergen, CO2) extinguish fires without water, residue, or electrical conductivity — preserving sensitive electronics. Water causes immediate short circuits. Foam leaves damaging residue. Powder infiltrates and destroys components. Electrical fires = Class C → gas-based systems are the standard for data centers."
+  },
+  {
+    "id": 49,
+    "domain": "D5",
+    "question": "What measure can be taken to mitigate the risks associated with data remanence?",
+    "options": [
+      "Using strong encryption for all data",
+      "Implementing a robust data backup policy",
+      "Performing secure data deletion techniques",
+      "Frequently updating software applications"
+    ],
+    "answer": 2,
+    "explanation": "Data remanence is the persistence of data on storage media even after standard deletion. Secure deletion techniques (Overwriting, Degaussing, Cryptographic Erasure, Physical Destruction) make data irrecoverable. Encryption protects data in use/transit but doesn't eliminate remanence. For SSDs: Cryptographic Erasure or physical destruction."
+  },
+  {
+    "id": 50,
+    "domain": "D4",
+    "question": "Jenny wants to ensure that only devices meeting the company's security standards can connect to the corporate network. Which technology should she implement?",
+    "options": [
+      "Virtual Private Network (VPN)",
+      "Intrusion Detection System (IDS)",
+      "Network Access Control (NAC)",
+      "Firewall"
+    ],
+    "answer": 2,
+    "explanation": "NAC evaluates device security posture before granting network access. It checks: antivirus status, OS patches, firewall enabled, certificates, disk encryption. Non-compliant devices are quarantined or denied. Key distinction: NAC = WHO/WHAT connects; Firewall = WHAT traffic passes. Key indicator: 'devices meeting security standards' + 'connect to network' = always NAC."
+  },
+  {
+    "id": 51,
+    "domain": "D5",
+    "question": "Why is it important for an organization to maintain an accurate inventory of its data assets, including location, retention period, and destruction requirements?",
+    "options": [
+      "To ensure efficient use of storage space",
+      "To maintain data accuracy and reliability",
+      "To comply with legal and regulatory requirements and enhance data security",
+      "To reduce the costs associated with data management"
+    ],
+    "answer": 2,
+    "explanation": "The three inventory elements (location, retention, destruction) map directly to regulatory requirements: GDPR Article 30 requires records of processing activities; retention periods are mandated by GDPR, HIPAA, SOX, PIPEDA; secure destruction is required by all major privacy regulations. The primary reason is compliance + security."
+  },
+  {
+    "id": 52,
+    "domain": "D3",
+    "question": "Which of the following best describes the purpose of out-of-band distribution in authentication processes?",
+    "options": [
+      "To reduce the complexity of the authentication process",
+      "To provide an additional layer of security by using a separate communication channel",
+      "To eliminate the need for multi-factor authentication",
+      "To streamline user access to multiple systems"
+    ],
+    "answer": 1,
+    "explanation": "Out-of-band authentication uses a SEPARATE communication channel from the primary transaction channel. Example: Web session (in-band) + SMS code on phone (out-of-band). If an attacker compromises the main channel, they still cannot access the secondary channel. This provides resilience: attacker must compromise BOTH channels simultaneously."
+  },
+  {
+    "id": 53,
+    "domain": "D5",
+    "question": "What type of malware is Emily likely dealing with if she observes increased network traffic and automatic propagation without user interaction?",
+    "options": [
+      "Virus",
+      "Spyware",
+      "Worm",
+      "Trojan Horse"
+    ],
+    "answer": 2,
+    "explanation": "A Worm propagates AUTOMATICALLY across networks WITHOUT requiring user interaction, generating significant network traffic. A Virus requires user interaction (opening an infected file). Spyware secretly monitors but does not propagate automatically. A Trojan requires user interaction to install."
+  },
+  {
+    "id": 54,
+    "domain": "D3",
+    "question": "Security cameras and motion sensors are examples of which type of access control that helps in identifying and recording unauthorized activities?",
+    "options": [
+      "Deterrent Access Control",
+      "Preventive Access Control",
+      "Corrective Access Control",
+      "Detective Access Control"
+    ],
+    "answer": 3,
+    "explanation": "Detective controls IDENTIFY and RECORD unauthorized activities. Key function words: 'identifying' + 'recording' = Detective. Deterrent controls DISCOURAGE (visible cameras with signs). Preventive controls BLOCK access. Corrective controls FIX problems after the fact. Important nuance: visible camera = Deterrent (psychology) AND Detective (recording)."
+  },
+  {
+    "id": 55,
+    "domain": "D3",
+    "question": "In a secure government facility, access to information is based on the classification level of the data and the clearance level of the user. This is an example of which type of access control?",
+    "options": [
+      "Discretionary Access Control (DAC)",
+      "Mandatory Access Control (MAC)",
+      "Role-Based Access Control (RBAC)",
+      "Attribute-Based Access Control (ABAC)"
+    ],
+    "answer": 1,
+    "explanation": "MAC uses centrally-imposed classification levels for data (Unclassified, Confidential, Secret, Top Secret) matched against user clearance levels. No individual can override these assignments. Bell-LaPadula model: No Read Up, No Write Down. Key indicators: 'classification level' + 'clearance level' + 'government facility' = always MAC."
+  },
+  {
+    "id": 56,
+    "domain": "D4",
+    "question": "Which command-line tool is used to display the path that a packet takes from the source host to the destination host, while also recording the time taken for each hop?",
+    "options": [
+      "netstat",
+      "nslookup",
+      "ping",
+      "traceroute"
+    ],
+    "answer": 3,
+    "explanation": "Traceroute determines the route taken by packets across an IP network, showing each hop with latency. Netstat displays active network connections. Nslookup queries DNS servers. Ping tests reachability and measures total RTT but does NOT show the path. Key indicators: 'path' + 'each hop' = always traceroute."
+  },
+  {
+    "id": 57,
+    "domain": "D2",
+    "question": "In the context of BC/DR, what is the purpose of a Memorandum of Understanding (MOU)?",
+    "options": [
+      "To outline the legal responsibilities and obligations between parties during a disaster",
+      "To establish a formal agreement for resource sharing and mutual aid during a disaster",
+      "To provide a detailed plan for restoring IT systems after a disaster",
+      "To document the financial terms and conditions for disaster recovery services"
+    ],
+    "answer": 1,
+    "explanation": "An MOU establishes a framework of cooperation and mutual aid between organizations — resource sharing during disasters. It is NOT legally binding (unlike SLAs). Key comparison: MOU = good-faith cooperation agreement; SLA = legally binding service contract with penalties; DRP = operational IT restoration plan."
+  },
+  {
+    "id": 58,
+    "domain": "D2",
+    "question": "Which type of disaster recovery site is equipped with necessary hardware and connectivity but requires some setup before it can become fully operational?",
+    "options": [
+      "Hot Site",
+      "Warm Site",
+      "Cloud Site",
+      "Cold Site"
+    ],
+    "answer": 1,
+    "explanation": "A Warm Site has hardware and connectivity in place but requires configuration and data restoration before becoming fully operational (hours to days). Hot Site = fully operational immediately (minutes), highest cost. Cold Site = empty space only (weeks to set up), lowest cost. RTO: Hot (minutes) < Warm (hours/days) < Cold (weeks)."
+  },
+  {
+    "id": 59,
+    "domain": "D4",
+    "question": "Which process occurs as data moves UP the layers of the OSI model?",
+    "options": [
+      "Encapsulation",
+      "De-encapsulation",
+      "Segmentation",
+      "Concatenation"
+    ],
+    "answer": 1,
+    "explanation": "As data moves UP the OSI layers (Physical → Application), each layer removes its own header — this is De-encapsulation. Moving DOWN (Application → Physical) = Encapsulation (each layer ADDS a header). PDU progression upward: Bits → Frame → Packet → Segment → Data. Key rule: UP = De-encapsulation; DOWN = Encapsulation."
+  },
+  {
+    "id": 60,
+    "domain": "D4",
+    "question": "Which step of the TCP three-way handshake involves the server acknowledging the client's connection request?",
+    "options": [
+      "SYN packet",
+      "SYN-ACK packet",
+      "ACK packet",
+      "Data packet"
+    ],
+    "answer": 1,
+    "explanation": "TCP Three-Way Handshake: Step 1 — Client sends SYN; Step 2 — Server sends SYN-ACK (acknowledges the client's request); Step 3 — Client sends ACK. The SYN-ACK is the ONLY step sent by the SERVER in the handshake. SYN Flood Attack exploits this by sending many SYNs without completing ACKs."
+  },
+  {
+    "id": 61,
+    "domain": "D5",
+    "question": "As the new cybersecurity officer, you propose establishing a security baseline. Which of the following BEST describes the primary benefit of this approach?",
+    "options": [
+      "It ensures that all system patches and updates are applied in real time",
+      "It serves as a minimum level of security against which all system changes are evaluated",
+      "It guarantees that all network traffic is encrypted to maintain data confidentiality",
+      "It optimizes system performance by automatically allocating network resources"
+    ],
+    "answer": 1,
+    "explanation": "A Security Baseline defines the MINIMUM required security configuration for all systems. All changes are evaluated against this baseline. Non-compliant devices are quarantined until remediated. Recognized baselines: CIS Benchmarks, NIST SP 800-53, DISA STIGs. Key concept: baseline = reference standard for evaluating security posture."
+  },
+  {
+    "id": 62,
+    "domain": "D1",
+    "question": "You've just discovered that an unknown attacker has obtained unauthorized access to your company's client database. This situation is best defined as:",
+    "options": [
+      "Exploit",
+      "Breach",
+      "Intrusion",
+      "Zero Day"
+    ],
+    "answer": 1,
+    "explanation": "A Breach involves unauthorized access, compromise, disclosure, or acquisition of data. An Exploit is the code/technique used to take advantage of a vulnerability. An Intrusion is unauthorized access to a system (broader). A Zero Day is a previously unknown vulnerability. Key indicator: 'unauthorized access to data/database' = Breach."
+  },
+  {
+    "id": 63,
+    "domain": "D4",
+    "question": "What is the primary purpose of a 'firewall' in network security?",
+    "options": [
+      "To filter incoming and outgoing network traffic based on a set of user-defined rules",
+      "To detect and remove malware from a computer system",
+      "To ensure data backup in case of system failures",
+      "To manage user identities and their access privileges"
+    ],
+    "answer": 0,
+    "explanation": "A firewall acts as a controlled barrier between networks, examining traffic according to predefined rules (IP addresses, ports, protocols) and deciding to allow or block it. Detecting/removing malware = antivirus/EDR; ensuring backups = BC/DR; managing identities and privileges = IAM."
+  },
+  {
+    "id": 64,
+    "domain": "D4",
+    "question": "Which of the following networking devices primarily operates at Layer 1 (Physical Layer) of the OSI model?",
+    "options": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Firewall"
+    ],
+    "answer": 0,
+    "explanation": "A hub is a purely physical device: it receives a signal on one port and retransmits (broadcasts) it on all other ports, without any intelligence or address analysis. Switch operates at Layer 2 (MAC addresses), Router at Layer 3 (IP addresses), and Firewall can operate at multiple layers (3 to 7)."
+  },
+  {
+    "id": 65,
+    "domain": "D1",
+    "question": "What is the main function of 'encryption' in data protection?",
+    "options": [
+      "To increase data storage efficiency",
+      "To enhance the speed of data transmission",
+      "To ensure the availability of data during network outages",
+      "To convert data into a coded format to prevent unauthorized access"
+    ],
+    "answer": 3,
+    "explanation": "Encryption transforms readable data (plaintext) into a coded format (ciphertext) using an algorithm and a key. Only a person with the correct key can restore the original data — a fundamental confidentiality control. Compression increases storage efficiency; availability comes from redundancy/BC-DR."
+  },
+  {
+    "id": 66,
+    "domain": "D4",
+    "question": "In the context of an Intrusion Prevention System (IPS), what does a 'False Negative' represent?",
+    "options": [
+      "A legitimate threat was correctly identified and flagged by the system",
+      "A harmless activity was incorrectly identified as a threat by the system",
+      "A legitimate threat went unnoticed by the system",
+      "A harmless activity was not detected by the system"
+    ],
+    "answer": 2,
+    "explanation": "A False Negative occurs when a real threat exists but the system fails to detect it — the most dangerous scenario. A correctly identified threat = True Positive. An inoffensive activity incorrectly flagged = False Positive. An inoffensive activity not detected = True Negative."
+  },
+  {
+    "id": 67,
+    "domain": "D1",
+    "question": "Which of the following is often considered the weakest link in an organization's information security chain?",
+    "options": [
+      "Advanced encryption techniques",
+      "People",
+      "Hardware firewalls",
+      "Intrusion Detection Systems (IDS)"
+    ],
+    "answer": 1,
+    "explanation": "Humans are frequently the most vulnerable element, victims of social engineering, configuration errors, or poor practices — regardless of the robustness of technical controls. This is why security awareness training is critical (Domain 5)."
+  },
+  {
+    "id": 68,
+    "domain": "D5",
+    "question": "What is 'phishing' primarily associated with?",
+    "options": [
+      "Creating secure network topologies",
+      "Attempting to trick individuals into revealing sensitive information, typically through deceptive emails or websites",
+      "Ensuring data remains encrypted during transmission",
+      "Physical security measures like biometric systems"
+    ],
+    "answer": 1,
+    "explanation": "Phishing is a social engineering technique where the attacker impersonates a legitimate entity to manipulate the victim into divulging sensitive information or clicking on malicious links. It targets humans, not technical systems."
+  },
+  {
+    "id": 69,
+    "domain": "D4",
+    "question": "In a Man-in-the-Middle (MitM) attack, what is the primary role of the attacker?",
+    "options": [
+      "The attacker provides security for the communication between two parties",
+      "The attacker assists in establishing a secure connection between two parties",
+      "The attacker intercepts and possibly alters communication between two parties",
+      "The attacker ensures data integrity for the parties involved"
+    ],
+    "answer": 2,
+    "explanation": "In a MitM attack, the attacker secretly positions themselves between two communicating parties, intercepting traffic without their knowledge and potentially altering the exchanged data — an attack on confidentiality and integrity, often countered by TLS/SSL encryption."
+  },
+  {
+    "id": 70,
+    "domain": "D1",
+    "question": "Sarah receives an email with a contract attached. She wants to be certain it was sent by her business partner John and that it has not been modified during transmission. Which technology can provide this assurance?",
+    "options": [
+      "Data Compression",
+      "Firewall",
+      "Digital Signature",
+      "Symmetric Encryption"
+    ],
+    "answer": 2,
+    "explanation": "A digital signature provides authentication/non-repudiation (proves the document comes from John via his private key) and integrity (verifies via a hash that the document has not been modified). Neither a firewall nor compression addresses this need."
+  },
+  {
+    "id": 71,
+    "domain": "D1",
+    "question": "What does a Public Key Infrastructure (PKI) do?",
+    "options": [
+      "Filters web content",
+      "Monitors network traffic",
+      "Manages digital identities and certificates",
+      "Controls access to databases"
+    ],
+    "answer": 2,
+    "explanation": "A PKI is a set of policies, roles, and procedures enabling the creation, management, distribution, and revocation of digital certificates and public keys. It establishes trust between parties by linking a digital identity to a public key via a verifiable certificate."
+  },
+  {
+    "id": 72,
+    "domain": "D4",
+    "question": "Which of the following networking devices primarily operates at Layer 3 (Network Layer) of the OSI model?",
+    "options": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Repeater"
+    ],
+    "answer": 2,
+    "explanation": "A router operates at Layer 3 and uses IP addresses to determine the best path for forwarding packets between different networks, using routing tables and routing protocols. A hub = Layer 1, Switch = Layer 2, Repeater = Layer 1."
+  },
+  {
+    "id": 73,
+    "domain": "D4",
+    "question": "In a star network topology, if one of the nodes fails, what is the impact on the rest of the network?",
+    "options": [
+      "The entire network fails",
+      "Only the failed node is affected",
+      "Half of the network fails",
+      "The central node fails"
+    ],
+    "answer": 1,
+    "explanation": "In a star topology, each node is individually connected to a central point. If a peripheral node fails, only its connection is affected — the rest of the network continues to function normally. The central point (switch/hub) is the single point of failure for the whole network."
+  },
+  {
+    "id": 74,
+    "domain": "D3",
+    "question": "John decided to hash passwords at his organization. A colleague suggested he should also 'salt' the passwords. What does the term 'salting' refer to in this context?",
+    "options": [
+      "Adding extra characters at the end of the password before hashing",
+      "Encrypting the password hash",
+      "Adding random data to the password before hashing",
+      "Replacing some characters in the password with special characters before hashing"
+    ],
+    "answer": 2,
+    "explanation": "Salting consists of adding a unique random value to each password before hashing, ensuring different hashes even for identical passwords, and countering rainbow table attacks. It is NOT encrypting the hash, nor simply adding fixed characters."
+  },
+  {
+    "id": 75,
+    "domain": "D5",
+    "question": "Which of the following best describes an SQL Injection attack?",
+    "options": [
+      "The attacker overloads the server with multiple requests, causing it to crash",
+      "The attacker intercepts and modifies data transmitted between two parties",
+      "The attacker inserts malicious SQL statements into an entry field for execution",
+      "The attacker uses a software bug to gain unauthorized access to a system"
+    ],
+    "answer": 2,
+    "explanation": "An SQL Injection exploits insufficient input validation: the attacker inserts malicious SQL commands into an input field, which are then executed by the underlying database. Countermeasures: parameterized queries and input validation. Option A = DoS; Option B = MitM."
+  },
+  {
+    "id": 76,
+    "domain": "D5",
+    "question": "Which of the following statements best describes the difference between a computer virus and a worm?",
+    "options": [
+      "A virus can replicate itself, while a worm requires user action to propagate",
+      "A worm can replicate itself and spread without user action, while a virus requires some form of user action to propagate",
+      "Both a virus and a worm require user action to propagate",
+      "Both a virus and a worm can replicate and spread without any user action"
+    ],
+    "answer": 1,
+    "explanation": "A virus attaches to a legitimate file and requires a human action to activate. A worm is an autonomous program capable of replicating and spreading through a network by itself, without user intervention."
+  },
+  {
+    "id": 77,
+    "domain": "D3",
+    "question": "Which of the following is an example of a knowledge-based authentication method?",
+    "options": [
+      "Fingerprint Recognition",
+      "Iris Scanning",
+      "Facial Recognition",
+      "Passwords"
+    ],
+    "answer": 3,
+    "explanation": "Knowledge-based authentication relies on information only the legitimate person knows (password, PIN). The three other options are 'inherence' factor (biometrics — physical characteristics). MFA combines at least two of the three factors: knowledge, possession, inherence."
+  },
+  {
+    "id": 78,
+    "domain": "D1",
+    "question": "A company fails to comply with a government regulation protecting consumer data and is fined by a regulatory agency. Which type of law is most likely to be applied?",
+    "options": [
+      "Criminal Law",
+      "Civil Law",
+      "Administrative Law",
+      "Common Law"
+    ],
+    "answer": 2,
+    "explanation": "Administrative law governs rules and decisions issued by government agencies to regulate specific sectors. An agency can impose administrative sanctions (fines) without a criminal or civil trial. GDPR, HIPAA, and other data protection regulations operate under administrative law frameworks."
+  },
+  {
+    "id": 79,
+    "domain": "D1",
+    "question": "What does 'integrity' refer to in the context of information security?",
+    "options": [
+      "Ensuring that only authorized users have access to resources",
+      "Ensuring the proper destruction of data once it's no longer needed",
+      "Guaranteeing that data remains accurate and has not been tampered with",
+      "The practice of providing proof of a sent or received message"
+    ],
+    "answer": 2,
+    "explanation": "Integrity (the 'I' in CIA triad) guarantees that data remains accurate and has not been modified without authorization. Option A = Confidentiality. Option D = Non-repudiation. Controls that support integrity include hashing, digital signatures, and checksums."
+  },
+  {
+    "id": 80,
+    "domain": "D4",
+    "question": "Which security protocol is used to encrypt and authenticate data at the IP layer, commonly utilized in VPNs?",
+    "options": [
+      "SSL/TLS",
+      "HTTPS",
+      "IPSec",
+      "PPTP"
+    ],
+    "answer": 2,
+    "explanation": "IPsec operates at Layer 3 (IP) to encrypt and authenticate each IP packet, widely used for establishing secure VPNs (site-to-site and remote access). SSL/TLS operates at the transport layer. HTTPS uses TLS for web traffic. PPTP is an older, deprecated VPN protocol."
+  },
+  {
+    "id": 81,
+    "domain": "D2",
+    "question": "Which of the following disaster recovery solutions is a fully operational offsite data center configured to mirror the primary site, allowing for immediate switchover?",
+    "options": [
+      "Cold Site",
+      "Warm Site",
+      "Hot Site",
+      "Mirror Site"
+    ],
+    "answer": 3,
+    "explanation": "A Mirror Site is an exact, real-time synchronized replica of the primary site, permanently operational, enabling immediate failover with an RTO near zero — the most expensive but most robust DR solution. A Hot Site is fully operational but not always a real-time mirror. Cold Site = empty space only."
+  },
+  {
+    "id": 82,
+    "domain": "D1",
+    "question": "Which financial metric represents the estimated monetary loss resulting from a single occurrence of a risk event?",
+    "options": [
+      "ALE (Annual Loss Expectancy)",
+      "ARO (Annual Rate of Occurrence)",
+      "SLE (Single Loss Expectancy)",
+      "ROI (Return on Investment)"
+    ],
+    "answer": 2,
+    "explanation": "The SLE represents the estimated financial loss resulting from a single risk event: SLE = Asset Value (AV) × Exposure Factor (EF). The ALE (annual loss) = SLE × ARO (annual frequency). SLE is the single-event metric; ALE is the annualized metric used in quantitative risk analysis."
+  },
+  {
+    "id": 83,
+    "domain": "D3",
+    "question": "Which principle ensures users have only the necessary permissions and tasks are divided among different people?",
+    "options": [
+      "Task Division",
+      "Principle of Least Privilege",
+      "Two-Person Rule",
+      "Segregation of Duties"
+    ],
+    "answer": 3,
+    "explanation": "Segregation of Duties divides critical responsibilities among multiple different people so that no individual has all the privileges necessary for a sensitive action from start to finish, reducing the risk of fraud. Least Privilege = each user gets only the minimum rights needed for their role."
+  },
+  {
+    "id": 84,
+    "domain": "D1",
+    "question": "Which of the following security concepts focuses on ensuring that data and systems are accessible when needed, especially during critical business operations?",
+    "options": [
+      "Integrity",
+      "Confidentiality",
+      "Availability",
+      "Authentication"
+    ],
+    "answer": 2,
+    "explanation": "Availability (the 'A' in the CIA triad) guarantees that data and systems are accessible to authorized users when they need them, through redundancy, backups, and BCP/DRP. The opposite threat is DoS (Denial of Service). The other two pillars are Confidentiality (C) and Integrity (I)."
+  },
+  {
+    "id": 85,
+    "domain": "D4",
+    "question": "Which security approach divides a network into smaller zones to limit unauthorized access and reduce the attack surface?",
+    "options": [
+      "Network Partitioning",
+      "Micro-segmentation",
+      "Firewall Implementation",
+      "Subnetting"
+    ],
+    "answer": 1,
+    "explanation": "Micro-segmentation divides a network into granular isolated zones with specific security policies per segment, preventing lateral movement even from an internal attacker. Subnetting is a broader IP addressing technique. Firewalls control traffic between segments."
+  },
+  {
+    "id": 86,
+    "domain": "D5",
+    "question": "Which major vulnerability often affects Internet of Things (IoT) devices and puts them at risk?",
+    "options": [
+      "Hardware limitations",
+      "Infrequent software updates",
+      "Use of open-source software",
+      "Mobile compatibility"
+    ],
+    "answer": 1,
+    "explanation": "IoT devices are often neglected for security maintenance: security updates are rare and often not applied, leaving known vulnerabilities unpatched — a prime target for botnets (e.g., Mirai). Their limited processing power also restricts the security controls that can be deployed."
+  },
+  {
+    "id": 87,
+    "domain": "D1",
+    "question": "Which encryption technique uses a single secret key to both encrypt and decrypt information?",
+    "options": [
+      "Asymmetric encryption",
+      "Symmetric encryption",
+      "Hybrid encryption",
+      "Key exchange method"
+    ],
+    "answer": 1,
+    "explanation": "Symmetric encryption uses a single shared secret key for both encryption and decryption. Faster than asymmetric, its main challenge is secure key distribution. Examples: AES (current standard), DES (obsolete), 3DES (deprecated). Asymmetric uses a public/private key pair."
+  },
+  {
+    "id": 88,
+    "domain": "D4",
+    "question": "Which of the following tools is primarily used to segregate network traffic and create isolated segments within an organization's network?",
+    "options": [
+      "Proxy Server",
+      "Router",
+      "IPS",
+      "VLAN"
+    ],
+    "answer": 3,
+    "explanation": "A VLAN (Virtual Local Area Network) logically segments a physical network into multiple isolated virtual networks without separate cabling. Communication between different VLANs requires routing (inter-VLAN routing). VLANs reduce broadcast domains and improve security through isolation."
+  },
+  {
+    "id": 89,
+    "domain": "D1",
+    "question": "Which of the following security principles ensures that an individual cannot deny the authenticity of their actions?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Non-repudiation",
+      "Authentication"
+    ],
+    "answer": 2,
+    "explanation": "Non-repudiation guarantees that a person cannot deny having performed an action, often enforced via digital signatures that cryptographically link an action to the actor's identity. It is distinct from Authentication (proving identity) and Integrity (data unchanged)."
+  },
+  {
+    "id": 90,
+    "domain": "D3",
+    "question": "Which security mechanism requires multiple pieces of evidence, like something you know and something you have, to authenticate?",
+    "options": [
+      "Single Factor Authentication",
+      "Multifactor Authentication",
+      "Biometric Verification",
+      "Token-based Authentication"
+    ],
+    "answer": 1,
+    "explanation": "MFA (Multifactor Authentication) requires at least two distinct factors from: knowledge (password/PIN), possession (token/phone), inherence (biometrics). Even if one factor is compromised, the attacker must still pass the second factor. Single Factor = only one type of evidence."
+  },
+  {
+    "id": 91,
+    "domain": "D4",
+    "question": "Linda wants to move her company's email system to the cloud so that employees can access the service via a web browser without managing the underlying software. Which cloud service model is she considering?",
+    "options": [
+      "FaaS (Function as a Service)",
+      "PaaS (Platform as a Service)",
+      "SaaS (Software as a Service)",
+      "IaaS (Infrastructure as a Service)"
+    ],
+    "answer": 2,
+    "explanation": "SaaS provides a complete software application accessible via browser, with no software or infrastructure management required from the client (e.g., Gmail, Microsoft 365). PaaS provides a development platform. IaaS provides raw infrastructure. FaaS provides serverless function execution."
+  },
+  {
+    "id": 92,
+    "domain": "D1",
+    "question": "Which of the following is an official statement of agreement, usually informal and not legally binding, often preceding a more detailed contract?",
+    "options": [
+      "SLA",
+      "MOU",
+      "NDA",
+      "MOA"
+    ],
+    "answer": 1,
+    "explanation": "An MOU (Memorandum of Understanding) expresses a mutual agreement between parties on common intentions, generally informal and not legally binding, often serving as a preliminary step before a more detailed contract. An SLA is legally binding. An NDA is a legally binding confidentiality contract."
+  },
+  {
+    "id": 93,
+    "domain": "D5",
+    "question": "What is the primary concern associated with shoulder surfing?",
+    "options": [
+      "Unauthorized access to a network",
+      "Unauthorized physical access to a secure facility",
+      "Unauthorized observation of sensitive information",
+      "Unauthorized modification of computer software"
+    ],
+    "answer": 2,
+    "explanation": "Shoulder surfing consists of discreetly observing over a victim's shoulder to capture sensitive information (password, PIN) — a purely visual observation-based attack. Countermeasures: privacy screens, awareness, positioning away from public view."
+  },
+  {
+    "id": 94,
+    "domain": "D4",
+    "question": "What is the primary goal of a Denial-of-Service (DoS) attack?",
+    "options": [
+      "To steal sensitive data from a target system",
+      "To gain unauthorized access to a target system",
+      "To overwhelm and disrupt the availability of a target system or network",
+      "To quietly monitor network traffic without detection"
+    ],
+    "answer": 2,
+    "explanation": "A DoS attack aims to overwhelm a target system with excessive traffic, exhausting its resources and compromising availability (the 'A' in CIA triad). It does NOT target confidentiality or integrity. DDoS = Distributed DoS (multiple sources). Countermeasures: rate limiting, scrubbing centers, CDN."
+  },
+  {
+    "id": 95,
+    "domain": "D1",
+    "question": "Which document would a company ask a contractor to sign to ensure the confidentiality of proprietary information?",
+    "options": [
+      "NDA",
+      "SLA",
+      "MOA",
+      "MOU"
+    ],
+    "answer": 0,
+    "explanation": "An NDA (Non-Disclosure Agreement) is a legally binding contract obligating a party to keep confidential the proprietary or sensitive information to which they have access, under penalty of legal sanctions. An MOU is informal and non-binding. An SLA defines service quality commitments."
+  },
+  {
+    "id": 96,
+    "domain": "D4",
+    "question": "Marco is designing a cloud application. He doesn't want to manage the infrastructure or OS but wants control over the software and its configuration. Which cloud service model best suits his needs?",
+    "options": [
+      "CaaS (Container as a Service)",
+      "PaaS (Platform as a Service)",
+      "SaaS (Software as a Service)",
+      "IaaS (Infrastructure as a Service)"
+    ],
+    "answer": 1,
+    "explanation": "PaaS provides a fully managed platform, allowing Marco to focus on developing/configuring his application without managing infrastructure or OS. SaaS delivers a complete application with no development control. IaaS provides raw infrastructure to manage. CaaS provides container orchestration."
+  },
+  {
+    "id": 97,
+    "domain": "D4",
+    "question": "Which of the below definitions represents the DMZ (Demilitarized Zone) in IT Security?",
+    "options": [
+      "An isolated network segment designed for public-facing servers",
+      "A secure area where sensitive data is encrypted and stored",
+      "A monitoring tool used for detecting network intrusions",
+      "The primary database where all user credentials are stored"
+    ],
+    "answer": 0,
+    "explanation": "The DMZ is an intermediate and isolated network segment between the internal and external networks, hosting services accessible from the outside (web servers, email, public DNS), delimited by two firewalls. It protects the internal network by exposing only public-facing services."
+  },
+  {
+    "id": 98,
+    "domain": "D5",
+    "question": "In the context of cybersecurity, what does 'phishing' primarily aim to obtain?",
+    "options": [
+      "Technical vulnerabilities in software",
+      "Unauthorized physical access to facilities",
+      "Sensitive user information through deceptive means",
+      "Network traffic patterns"
+    ],
+    "answer": 2,
+    "explanation": "Phishing aims to obtain sensitive information by deceiving the victim, typically via emails or websites impersonating a legitimate entity. It targets the human element (social engineering), not technical systems or physical access."
+  },
+  {
+    "id": 99,
+    "domain": "D1",
+    "question": "Which of the following is most suitable for ensuring the security of data in motion?",
+    "options": [
+      "Full Disk Encryption",
+      "Public Key Infrastructure (PKI)",
+      "Data Loss Prevention (DLP)",
+      "Data-at-rest Encryption"
+    ],
+    "answer": 1,
+    "explanation": "PKI enables encrypted and authenticated connections via TLS/SSL for data in transit (e.g., HTTPS), using digital certificates and public/private key pairs. Full Disk Encryption and Data-at-rest Encryption protect stored data. DLP prevents unauthorized data exfiltration."
+  },
+  {
+    "id": 100,
+    "domain": "D5",
+    "question": "Which of the following best describes a scenario where an IPS blocks legitimate traffic, mistakenly identifying it as malicious?",
+    "options": [
+      "True Positive",
+      "False Positive",
+      "True Negative",
+      "False Negative"
+    ],
+    "answer": 1,
+    "explanation": "A False Positive occurs when a system incorrectly identifies a legitimate activity as a threat, blocking it erroneously. False Positives cause operational problems and require adjustment of detection rules. False Negative = real threat not detected (the most dangerous scenario)."
+  },
+  {
+    "id": 101,
+    "domain": "D1",
+    "question": "Which of the following is a fundamental objective of security awareness training for employees?",
+    "options": [
+      "To enable employees to identify and report vulnerabilities in the company's software applications",
+      "To ensure that employees understand and adhere to the company's IT procurement process",
+      "To educate employees on recognizing and responding to potential security threats",
+      "To prepare employees for obtaining certifications in cybersecurity disciplines"
+    ],
+    "answer": 2,
+    "explanation": "Security awareness training teaches employees how to recognize common threats (phishing, social engineering) and how to respond correctly, reducing human risk — the weakest link in the security chain. It does NOT replace technical security certifications or VA/PT activities."
+  },
+  {
+    "id": 102,
+    "domain": "D1",
+    "question": "Which of the following strategies involves completely eliminating the possibility of a specific threat occurring, often by not engaging in a certain activity or process?",
+    "options": [
+      "Risk Reduction",
+      "Risk Acceptance",
+      "Risk Transfer",
+      "Risk Avoidance"
+    ],
+    "answer": 3,
+    "explanation": "Risk Avoidance consists of completely eliminating exposure to a specific risk by ceasing the activity that generates it — the only strategy aiming at total elimination rather than partial management. Example: not storing credit card data to avoid PCI-DSS risk."
+  },
+  {
+    "id": 103,
+    "domain": "D1",
+    "question": "What is the primary purpose of a cloud security group (CSG) in a public cloud environment?",
+    "options": [
+      "To provide physical security for cloud data centers",
+      "To manage access control for cloud resources",
+      "To optimize cloud resource allocation",
+      "To enforce regulatory compliance in the cloud"
+    ],
+    "answer": 1,
+    "explanation": "A cloud security group (CSG) acts as a virtual firewall that controls inbound and outbound traffic rules for cloud resources, making access control its primary purpose."
+  },
+  {
+    "id": 104,
+    "domain": "D1",
+    "question": "What is the main advantage of using a symmetric encryption algorithm over an asymmetric encryption algorithm?",
+    "options": [
+      "Symmetric encryption algorithms are faster and more efficient",
+      "Asymmetric encryption algorithms provide better security",
+      "Symmetric encryption algorithms require fewer resources",
+      "Asymmetric encryption algorithms are easier to implement"
+    ],
+    "answer": 0,
+    "explanation": "Symmetric encryption uses a single shared key for both encryption and decryption, making it significantly faster and more computationally efficient than asymmetric encryption, which relies on key pairs."
+  },
+  {
+    "id": 105,
+    "domain": "D1",
+    "question": "What is the primary purpose of using digital signatures in cryptographic protocols?",
+    "options": [
+      "To encrypt data for secure transmission",
+      "To verify the integrity and authenticity of data",
+      "To generate random cryptographic keys",
+      "To prevent unauthorized access to sensitive information"
+    ],
+    "answer": 1,
+    "explanation": "Digital signatures use asymmetric cryptography to verify that data has not been tampered with (integrity) and confirm the identity of the sender (authenticity), providing non-repudiation."
+  },
+  {
+    "id": 106,
+    "domain": "D4",
+    "question": "What security feature is commonly used with HTTPS?",
+    "options": [
+      "IPsec",
+      "SSH",
+      "SSL/TLS",
+      "VPN"
+    ],
+    "answer": 2,
+    "explanation": "HTTPS uses SSL/TLS (Secure Sockets Layer/Transport Layer Security) to encrypt communication between a web browser and a server, ensuring confidentiality and integrity of data in transit."
+  },
+  {
+    "id": 107,
+    "domain": "D4",
+    "question": "Which of the following is a characteristic of Infrastructure as a Service (IaaS)?",
+    "options": [
+      "Fully managed applications",
+      "Pay-as-you-go pricing model",
+      "Predetermined software configurations",
+      "Limited scalability options"
+    ],
+    "answer": 1,
+    "explanation": "A key characteristic of IaaS is its pay-as-you-go pricing model, which allows organizations to pay only for the computing resources they actually use, reducing capital expenditure."
+  },
+  {
+    "id": 108,
+    "domain": "D2",
+    "question": "What is the primary purpose of implementing a disaster recovery plan in a cloud environment?",
+    "options": [
+      "To prevent unauthorized access to cloud resources",
+      "To ensure continuous availability of critical services during a disaster",
+      "To optimize cloud resource utilization",
+      "To automate software deployment processes"
+    ],
+    "answer": 1,
+    "explanation": "A disaster recovery plan (DRP) focuses on restoring IT systems and ensuring critical business services remain available during and after a disaster, supporting business continuity objectives."
+  },
+  {
+    "id": 109,
+    "domain": "D4",
+    "question": "Which device is used to connect WAN to LAN?",
+    "options": [
+      "Firewalls",
+      "Router",
+      "Hub",
+      "Switch"
+    ],
+    "answer": 1,
+    "explanation": "A router operates at Layer 3 (Network layer) of the OSI model and connects different networks together, including connecting a local area network (LAN) to a wide area network (WAN) such as the internet."
+  },
+  {
+    "id": 110,
+    "domain": "D4",
+    "question": "Which cloud service model provides developers with a platform to build, deploy, and manage applications without managing underlying infrastructure?",
+    "options": [
+      "Infrastructure as a Service (IaaS)",
+      "Platform as a Service (PaaS)",
+      "Software as a Service (SaaS)",
+      "Function as a Service (FaaS)"
+    ],
+    "answer": 1,
+    "explanation": "PaaS provides a development environment and platform tools that allow developers to build and deploy applications without worrying about the underlying infrastructure such as servers, storage, and networking."
+  },
+  {
+    "id": 111,
+    "domain": "D1",
+    "question": "An entity that acts to exploit a target organization's system vulnerabilities is a:",
+    "options": [
+      "Threat",
+      "Threat Vector",
+      "Threat Actor",
+      "Attacker"
+    ],
+    "answer": 2,
+    "explanation": "A Threat Actor is an individual or a group posing a threat (NIST SP 800-150). A Threat Vector is a means by which a Threat Actor gains access to systems (phishing, trojans, baiting). An Attacker is always an individual, but a Threat Actor can be a group or an entity. A Threat is a circumstance that can adversely impact organizational operations."
+  },
+  {
+    "id": 112,
+    "domain": "D1",
+    "question": "Security posters are an element PRIMARILY employed in:",
+    "options": [
+      "Business Continuity Plans",
+      "Physical Security Controls",
+      "Incident Response Plans",
+      "Security Awareness"
+    ],
+    "answer": 3,
+    "explanation": "Security posters are used to raise the awareness of employees regarding security threats, and thus are primarily employed in Security Awareness (ISC2 Study Guide, chapter 5, module 4)."
+  },
+  {
+    "id": 113,
+    "domain": "D5",
+    "question": "A best practice of patch management is to:",
+    "options": [
+      "Apply patches according to the vendor's reputation",
+      "Apply patches every Wednesday",
+      "Test patches before applying them",
+      "Apply all patches as quickly as possible"
+    ],
+    "answer": 2,
+    "explanation": "Patches sometimes disrupt system configurations and stability. It is good practice to test patches in a designated qualification environment before applying them to production systems (ISC2 Study Guide, chapter 5, module 2). Applying patches as quickly as possible without testing is NOT a good practice."
+  },
+  {
+    "id": 114,
+    "domain": "D1",
+    "question": "Which of the following is NOT a social engineering technique?",
+    "options": [
+      "Pretexting",
+      "Quid pro quo",
+      "Segregation",
+      "Baiting"
+    ],
+    "answer": 2,
+    "explanation": "Segregation (Segregation of Duties / SoD) is a security principle designed to prevent fraud by dividing tasks among multiple persons — it is an administrative control, NOT a social engineering technique. Baiting uses false promises to lure victims. Pretexting manipulates victims into revealing information. Quid pro quo promises a benefit in exchange for information."
+  },
+  {
+    "id": 115,
+    "domain": "D1",
+    "question": "Governments can impose financial penalties as a consequence of breaking a:",
+    "options": [
+      "Regulation",
+      "Policy",
+      "Procedure",
+      "Standard"
+    ],
+    "answer": 0,
+    "explanation": "Standards are created by governing or professional bodies, not governments themselves. Policies and procedures are created by organizations and are not subject to government-imposed financial penalties. Only Regulations are enforced by governments with the authority to impose fines (ISC2 Study Guide Chapter 1, Module 4)."
+  },
+  {
+    "id": 116,
+    "domain": "D4",
+    "question": "How many layers does the OSI model have?",
+    "options": [
+      "7",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "The OSI model organizes communicating systems according to 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, and Application layer (ISC2 Study Guide Chapter 4, Module 1). The TCP/IP model has only 4 layers by comparison."
+  },
+  {
+    "id": 117,
+    "domain": "D5",
+    "question": "Which type of attack embeds malicious payload inside a reputable or trusted software?",
+    "options": [
+      "Rootkits",
+      "Phishing",
+      "Trojans",
+      "Cross-Site Scripting"
+    ],
+    "answer": 2,
+    "explanation": "Trojans are software that appears legitimate but has hidden malicious functions, exploiting the user's legitimate authorizations. Rootkits maintain privilege-level access while concealing malicious activity. Phishing redirects users to fraudulent sites. Cross-Site Scripting injects malicious code into websites."
+  },
+  {
+    "id": 118,
+    "domain": "D1",
+    "question": "A security safeguard is the same as a:",
+    "options": [
+      "Security control",
+      "Safety control",
+      "Privacy control",
+      "Security principle"
+    ],
+    "answer": 0,
+    "explanation": "Security safeguards are approved security measures taken to protect computational resources by eliminating or reducing risk. This definition matches the definition of security control as the means of managing risk, including policies, procedures, guidelines, and organizational structures (NIST SP 800-28 and NIST SP 800-160)."
+  },
+  {
+    "id": 119,
+    "domain": "D1",
+    "question": "Which of the following properties is NOT guaranteed by Digital Signatures?",
+    "options": [
+      "Integrity",
+      "Confidentiality",
+      "Non-repudiation",
+      "Authentication"
+    ],
+    "answer": 1,
+    "explanation": "A digital signature provides: data origin authentication, data integrity, and non-repudiation of the signer (NIST SP 800-12 Rev. 1). However, digital signatures cannot guarantee confidentiality — the message content remains readable by anyone. Confidentiality requires encryption, not signing."
+  },
+  {
+    "id": 120,
+    "domain": "D1",
+    "question": "According to the ISC2 canon 'Provide diligent and competent service to principals', ISC2 professionals are to:",
+    "options": [
+      "Avoid apparent or actual conflicts of interest",
+      "Promote the understanding and acceptance of prudent information security measures",
+      "Take care not to tarnish the reputation of other professionals through malice or indifference",
+      "Treat all members fairly and, when resolving conflicts, consider public safety and duties to principals"
+    ],
+    "answer": 0,
+    "explanation": "Avoiding conflicts of interest or the appearance thereof is a consequence of providing diligent and competent service to principals (ISC2 Code of Ethics). The other options correspond to the remaining three ethical canons: Protect society; Act honorably; Advance the profession."
+  },
+  {
+    "id": 121,
+    "domain": "D3",
+    "question": "Which of the following is an example of 2FA (Two-Factor Authentication)?",
+    "options": [
+      "Keys",
+      "Passwords",
+      "Badges",
+      "One-Time Passwords (OTP)"
+    ],
+    "answer": 3,
+    "explanation": "One-Time Passwords are typically generated by a device ('something you have') and required in addition to a main password ('something you know') — combining two distinct factors. Badges, keys, and passwords alone are single-factor and thus do NOT constitute 2FA."
+  },
+  {
+    "id": 122,
+    "domain": "D3",
+    "question": "Which of the following principles aims primarily at fraud detection?",
+    "options": [
+      "Defense in Depth",
+      "Separation of Duties",
+      "Least Privilege",
+      "Privileged Accounts"
+    ],
+    "answer": 1,
+    "explanation": "Separation of Duties segments operations requiring distinct users and authorizations, ensuring no single user can perpetrate and conceal fraud (ISC2 Study Guide Chapter 1, Module 3). Least Privilege gives only necessary privileges. Defense in Depth uses multiple security layers. Privileged Accounts refers to accounts with elevated permissions."
+  },
+  {
+    "id": 123,
+    "domain": "D4",
+    "question": "Which cloud deployment model is suited to companies with similar needs and concerns?",
+    "options": [
+      "Private cloud",
+      "Community cloud",
+      "Hybrid cloud",
+      "Multi-tenant"
+    ],
+    "answer": 1,
+    "explanation": "Community cloud allows several organizations with similar needs (technological or regulatory) to share cloud infrastructure, being cost-effective while addressing specific requirements. Private cloud is dedicated to a single organization. Hybrid cloud combines on-premises and public cloud. Multi-tenancy is an architecture where multiple tenants share resources but with isolated data."
+  },
+  {
+    "id": 124,
+    "domain": "D2",
+    "question": "Which of the following is NOT a possible model for an Incident Response Team (IRT)?",
+    "options": [
+      "Hybrid",
+      "Pre-existing",
+      "Leveraged",
+      "Dedicated"
+    ],
+    "answer": 1,
+    "explanation": "The three valid models for an Incident Response Team are: Leveraged (uses existing staff part-time), Dedicated (full-time IR team), and Hybrid (combination of both) — ISC2 Study Guide, Chapter 2, Module 1. 'Pre-existing' is not a recognized IRT model."
+  },
+  {
+    "id": 125,
+    "domain": "D4",
+    "question": "A web server that accepts requests from external clients should be placed in which network?",
+    "options": [
+      "VPN",
+      "Internal Network",
+      "Intranet",
+      "DMZ"
+    ],
+    "answer": 3,
+    "explanation": "The DMZ (demilitarized zone) is a physical or logical subnetwork that contains and exposes external-facing services (web servers, email). An Internal Network is isolated from external access. An Intranet is internal-only. A VPN creates a secure tunnel but is not where servers are hosted."
+  },
+  {
+    "id": 126,
+    "domain": "D5",
+    "question": "A device found not to comply with the security baseline should be:",
+    "options": [
+      "Marked as potentially vulnerable and placed in a quarantine area",
+      "Disabled or separated into a quarantine area until a virus scan can be run",
+      "Placed in a demilitarized zone (DMZ) until it can be reviewed and updated",
+      "Disabled or isolated into a quarantine area until it can be checked and updated"
+    ],
+    "answer": 3,
+    "explanation": "When a device is found non-compliant with the security baseline, it must be disabled or isolated in a quarantine area until it can be checked and updated (ISC2 Study Guide, chapter 5, module 2). A DMZ is a boundary network for public-facing services, NOT a quarantine zone for non-compliant devices."
+  },
+  {
+    "id": 127,
+    "domain": "D4",
+    "question": "What is the consequence of a Denial of Service (DoS) attack?",
+    "options": [
+      "Increase in the availability of resources",
+      "Malware infection",
+      "Remote control of a device",
+      "Exhaustion of device resources"
+    ],
+    "answer": 3,
+    "explanation": "A DoS attack consists of a malicious overload of requests that exhausts resources, rendering the service unavailable. It compromises Availability (the 'A' in CIA) but does NOT install malware, grant remote control, or increase availability. DDoS = distributed version using multiple sources."
+  },
+  {
+    "id": 128,
+    "domain": "D3",
+    "question": "The process of verifying or proving the user's identification is known as:",
+    "options": [
+      "Integrity",
+      "Authorization",
+      "Authentication",
+      "Confidentiality"
+    ],
+    "answer": 2,
+    "explanation": "Authentication is the verification of the identity of a user, process, or device, as a prerequisite to allowing access to resources. Authorization refers to the permissions granted after authentication. Confidentiality and Integrity are properties of information and systems, not processes."
+  },
+  {
+    "id": 129,
+    "domain": "D1",
+    "question": "Which of the following documents contains elements that are NOT mandatory?",
+    "options": [
+      "Policies",
+      "Guidelines",
+      "Regulations",
+      "Procedures"
+    ],
+    "answer": 1,
+    "explanation": "Only guidelines contain elements that may not be mandatory — they provide recommendations and best practices rather than strict requirements. Compliance with policies, procedures, and regulations is mandatory (ISC2 Study Guide Chapter 1, Module 4)."
+  },
+  {
+    "id": 130,
+    "domain": "D1",
+    "question": "Which of the following is the MOST significant reason for an organization to implement a security awareness program?",
+    "options": [
+      "To enable employees to easily detect and report cyberattacks before they cause harm",
+      "To reduce the overall rate of successful cyberattacks by minimizing human error",
+      "To satisfy regulatory and compliance requirements mandated by industry standards",
+      "To ensure employees are aware of the technical controls implemented by the IT department"
+    ],
+    "answer": 1,
+    "explanation": "Option A seems correct at first glance but detecting/reporting is only ONE way of achieving the broader goal. The MOST significant reason is B: reducing overall cyber risk by minimizing human error — the root cause of most successful attacks. Compliance (C) and awareness of IT controls (D) are secondary benefits, not the primary driver. The security awareness program targets the human element, which is the weakest link regardless of technical controls in place."
+  },
+  {
+    "id": 131,
+    "domain": "D1",
+    "question": "An organization has implemented firewalls, IDS, and encryption. Despite these controls, a data breach occurs due to an employee clicking a phishing link. Which of the following BEST explains this outcome?",
+    "options": [
+      "The technical controls were misconfigured and failed to detect the threat",
+      "Encryption does not protect against phishing attacks",
+      "Technical controls alone cannot compensate for the absence of human awareness",
+      "The IDS should have blocked the malicious email before it reached the employee"
+    ],
+    "answer": 2,
+    "explanation": "This is a classic trap: all technical controls were in place yet the breach still occurred. The correct answer is C because humans remain the weakest link regardless of technical sophistication. Options A and D assume the controls failed technically — but the scenario says they were in place and working. Option B is partially true but too narrow. The lesson: technical controls + security awareness training together are necessary; neither alone is sufficient."
+  },
+  {
+    "id": 132,
+    "domain": "D1",
+    "question": "Which of the following BEST distinguishes a Policy from a Standard in an organizational security framework?",
+    "options": [
+      "A policy is mandatory while a standard is optional",
+      "A policy states WHAT must be achieved while a standard specifies HOW to achieve it",
+      "A policy is created by IT while a standard is created by senior management",
+      "A policy applies to all employees while a standard applies only to technical staff"
+    ],
+    "answer": 1,
+    "explanation": "The key distinction is scope vs. specificity: a Policy defines high-level WHAT (goals, principles, mandatory requirements) while a Standard defines HOW to meet the policy (specific measurable requirements, configurations, benchmarks). Both are mandatory — option A is wrong. Both are approved by senior management — option C is wrong. Both apply broadly — option D is a distractor. Hierarchy: Policy → Standard → Procedure → Guideline."
+  },
+  {
+    "id": 133,
+    "domain": "D2",
+    "question": "A company's BCP states that customer-facing services must remain operational within 4 hours of a disruption. Which metric does this DIRECTLY represent?",
+    "options": [
+      "RPO — Recovery Point Objective",
+      "MTD — Maximum Tolerable Downtime",
+      "RTO — Recovery Time Objective",
+      "SLA — Service Level Agreement"
+    ],
+    "answer": 2,
+    "explanation": "RTO defines the maximum time allowed to restore a service after a disruption — here, 4 hours. This is a classic RTO trap: RPO defines maximum data LOSS (expressed in time), not service restoration time. MTD is the absolute ceiling beyond which the organization cannot survive — it is always ≥ RTO. An SLA is a contractual commitment to clients, not an internal recovery metric. Key rule: RTO = how fast to restore; RPO = how much data loss is acceptable."
+  },
+  {
+    "id": 134,
+    "domain": "D2",
+    "question": "During a tabletop exercise, the security team discovers that their backup site cannot be activated within the required RTO. What should be the IMMEDIATE next step?",
+    "options": [
+      "Declare the exercise a failure and restart from the beginning",
+      "Activate the actual backup site to verify the issue in a live environment",
+      "Document the gap and update the DRP to address the deficiency",
+      "Notify senior management that the organization is non-compliant"
+    ],
+    "answer": 2,
+    "explanation": "A tabletop exercise is a SIMULATION — its purpose is exactly to identify gaps before a real disaster. The correct response to discovering a gap is to document it and update the DRP. Option A is wrong because finding gaps is the exercise's goal, not a failure. Option B is dangerous — activating a live backup site during a simulated exercise is unnecessary and risky. Option D may follow eventually but is not the IMMEDIATE next step. Exercises feed directly back into plan improvement."
+  },
+  {
+    "id": 135,
+    "domain": "D2",
+    "question": "Which of the following scenarios represents the CORRECT relationship between BCP and DRP?",
+    "options": [
+      "The DRP is activated first to restore IT systems, then the BCP maintains business operations",
+      "The BCP and DRP are activated simultaneously and independently of each other",
+      "The BCP maintains critical operations DURING a disaster while the DRP restores IT systems AFTER",
+      "The BCP replaces the DRP once all critical systems have been restored"
+    ],
+    "answer": 2,
+    "explanation": "This is a high-frequency exam trap. BCP and DRP serve different but complementary purposes: BCP = keep the business running DURING the disruption (people, processes, workarounds); DRP = restore IT systems and technology AFTER or during the disruption. They run in parallel, not sequentially (eliminating A). They are NOT independent — DRP supports BCP execution (eliminating B). The BCP never 'replaces' the DRP — they are permanent separate documents (eliminating D)."
+  },
+  {
+    "id": 136,
+    "domain": "D2",
+    "question": "An organization suffers a ransomware attack that encrypts all production data. Backups exist but are 36 hours old. The organization's RPO is 24 hours. Which of the following statements is MOST accurate?",
+    "options": [
+      "The organization is within its RPO because backups exist",
+      "The organization has exceeded its RPO and will experience unacceptable data loss",
+      "The DRP should be activated to restore from the 36-hour-old backup without concern",
+      "The RTO has been violated because recovery will take more than 24 hours"
+    ],
+    "answer": 1,
+    "explanation": "RPO = 24 hours means the organization can tolerate losing at most 24 hours of data. The backup is 36 hours old, meaning 36 hours of data could be lost — exceeding the 24-hour RPO. Option A is wrong: backups exist but don't meet the RPO threshold. Option C ignores the RPO violation. Option D confuses RPO with RTO — the 24 hours here refers to data loss tolerance (RPO), not restoration time (RTO). This scenario tests whether you can apply RPO to a real situation."
+  },
+  {
+    "id": 137,
+    "domain": "D2",
+    "question": "Which phase of the incident response lifecycle is MOST likely to prevent future incidents from occurring?",
+    "options": [
+      "Containment — isolating the affected systems quickly",
+      "Eradication — removing the root cause of the incident",
+      "Post-Incident Activity — analyzing lessons learned and updating controls",
+      "Preparation — establishing policies and training before an incident occurs"
+    ],
+    "answer": 2,
+    "explanation": "This is a subtle trap between C and D. Preparation (D) prevents incidents proactively but is set BEFORE the incident cycle. Post-Incident Activity (C) is the phase that MOST directly prevents FUTURE incidents — it analyzes what went wrong, updates controls, patches gaps, and feeds improvements back into Preparation. This makes it the most impactful for preventing recurrence. Containment and Eradication address the current incident, not future ones. The NIST cycle is continuous precisely because Post-Incident feeds back into Preparation."
+  },
+  {
+    "id": 138,
+    "domain": "D3",
+    "question": "A user is granted READ access to a file by its owner, but the system administrator has set a DENY rule on the same file for that user. Which access control model BEST explains this scenario?",
+    "options": [
+      "MAC — because classification labels override owner decisions",
+      "DAC — because the owner granted access but the admin's DENY takes precedence",
+      "RBAC — because access is determined by the user's role in the system",
+      "ABAC — because multiple attributes (owner grant + admin deny) determine access"
+    ],
+    "answer": 1,
+    "explanation": "In DAC (Discretionary Access Control), the data owner controls access — but explicit DENY rules at the system level take precedence over GRANT permissions. This is a fundamental DAC behavior in systems like Windows NTFS. MAC uses mandatory classification labels regardless of owner wishes. RBAC bases access on roles, not individual grants/denies. ABAC uses dynamic attribute combinations. The key indicator here is 'owner granted access' — DAC is the model where owners control access, and explicit DENY always overrides ALLOW."
+  },
+  {
+    "id": 139,
+    "domain": "D3",
+    "question": "An employee transfers from the Finance department to the IT department. Three months later, an audit reveals the employee still has access to financial systems. Which TWO principles have been violated?",
+    "options": [
+      "Least Privilege and Separation of Duties",
+      "Need-to-Know and Non-repudiation",
+      "Least Privilege and Need-to-Know",
+      "Separation of Duties and Defense in Depth"
+    ],
+    "answer": 2,
+    "explanation": "Two principles are violated: Least Privilege (the employee has MORE access than their current role requires — IT staff don't need financial system access) and Need-to-Know (they no longer have a business reason to access financial data). This situation is called Privilege Creep. Separation of Duties is about dividing tasks, not about excess access after role changes. Non-repudiation is about denying actions, not about access rights. The correct deprovisioning process should have revoked Finance access upon transfer."
+  },
+  {
+    "id": 140,
+    "domain": "D4",
+    "question": "A security analyst notices that an internal host is sending packets to an external IP on port 443 every 60 seconds, even outside business hours. No user is logged in. What type of threat does this MOST likely indicate?",
+    "options": [
+      "A Denial of Service attack targeting the external IP",
+      "A misconfigured scheduled update from a legitimate application",
+      "Command and Control (C2) communication from malware on the host",
+      "Normal HTTPS keepalive traffic from an idle web browser session"
+    ],
+    "answer": 2,
+    "explanation": "The combination of: regular beaconing (every 60 seconds), external destination, no user logged in, and port 443 (HTTPS, often used to blend with normal traffic) is the textbook signature of C2 (Command and Control) malware communication. Option B (misconfigured update) is plausible but legitimate software doesn't beacon to external IPs with no user present at precise intervals. Option D is eliminated because no user is logged in. Option A (DoS) would generate high-volume traffic, not regular small packets. Regular timed beaconing to external IPs = C2 indicator."
+  },
+  {
+    "id": 141,
+    "domain": "D4",
+    "question": "An organization wants to allow remote employees to access internal resources securely without exposing those resources to the internet. Which solution BEST meets this requirement?",
+    "options": [
+      "Deploy a DMZ and place all internal resources in it for remote access",
+      "Implement a VPN with strong authentication for remote employees",
+      "Configure port forwarding on the firewall for each internal resource",
+      "Use a public cloud to host copies of all internal resources"
+    ],
+    "answer": 1,
+    "explanation": "A VPN creates an encrypted tunnel allowing remote employees to access internal resources as if they were on the local network — without exposing those resources to the internet. Option A is wrong: the DMZ is designed for resources that MUST be internet-accessible (web servers, email) — placing internal resources in the DMZ exposes them. Option C (port forwarding) directly exposes internal systems to the internet — the opposite of the requirement. Option D (public cloud) creates data sovereignty and security issues. VPN = secure remote access without internet exposure."
+  },
+  {
+    "id": 142,
+    "domain": "D1",
+    "question": "A risk assessment identifies a threat with HIGH likelihood but LOW impact. A second threat has LOW likelihood but CRITICAL impact. Which threat should be prioritized for mitigation?",
+    "options": [
+      "The first threat, because high likelihood means it will almost certainly occur",
+      "The second threat, because critical impact could be catastrophic regardless of likelihood",
+      "Both threats equally, because likelihood and impact are equally weighted",
+      "Neither — both should be accepted since one has low impact and the other has low likelihood"
+    ],
+    "answer": 1,
+    "explanation": "This is a classic risk prioritization trap. Risk = Likelihood × Impact. Even with LOW likelihood, CRITICAL impact can produce a higher risk score than HIGH likelihood × LOW impact. Example: Likelihood 0.1 × Impact 10 = Risk 1.0 vs Likelihood 0.9 × Impact 0.5 = Risk 0.45. Beyond the math, catastrophic impacts (data destruction, business collapse, loss of life) justify mitigation even at low probability. Option A overweights likelihood. Option C ignores the asymmetry. Option D confuses low likelihood with acceptable risk — catastrophic events cannot simply be accepted."
+  },
+  {
+    "id": 143,
+    "domain": "D1",
+    "question": "Which of the following BEST describes the concept of 'Defense in Depth'?",
+    "options": [
+      "Deploying a next-generation firewall powerful enough to stop all known attacks",
+      "Implementing multiple overlapping security layers so that failure of one does not compromise the whole",
+      "Encrypting all data at rest and in transit to ensure confidentiality at every level",
+      "Conducting regular penetration tests to identify and fix vulnerabilities before attackers do"
+    ],
+    "answer": 1,
+    "explanation": "Defense in Depth (DiD) is the strategy of layering multiple independent security controls so that if one fails, others remain. No single control is assumed to be perfect. Option A contradicts DiD by relying on ONE powerful control. Option C (encryption everywhere) is ONE security layer, not multiple overlapping ones. Option D (pen testing) is a detective/corrective activity, not a layered defense strategy. Key principle: assume breach at each layer; design each layer to limit the blast radius. Origins: military concept of trading space for time by forcing adversaries through multiple defensive lines."
+  },
+  {
+    "id": 144,
+    "domain": "D5",
+    "question": "An organization's security policy requires that all departing employees have their access revoked within 2 hours of their last working day. An employee leaves on Friday evening and their account is still active Monday morning. Which control has FAILED?",
+    "options": [
+      "The Least Privilege principle — the employee had too many permissions",
+      "The account deprovisioning process — offboarding procedures were not followed",
+      "The authentication system — it should have detected the account was inactive",
+      "The audit log review — security staff should have noticed the login attempts"
+    ],
+    "answer": 1,
+    "explanation": "The specific control that failed is the deprovisioning process — the procedural/operational control that requires timely account termination. Least Privilege (A) is about the AMOUNT of access, not about TIMING of revocation. The authentication system (C) doesn't automatically expire accounts — that's an HR/IT process responsibility. Audit log review (D) is a detective control that might CATCH the failure but didn't cause it. The root cause is a failed offboarding procedure. This is why automated IAM (Identity and Access Management) systems with HR integration are recommended."
+  },
+  {
+    "id": 145,
+    "domain": "D2",
+    "question": "Which of the following BEST describes the difference between a Hot Site and a Mirror Site in disaster recovery?",
+    "options": [
+      "A Hot Site is always online while a Mirror Site is only activated during a disaster",
+      "A Mirror Site maintains real-time data synchronization while a Hot Site may have a data lag",
+      "A Hot Site is less expensive than a Mirror Site because it shares resources with other organizations",
+      "A Mirror Site requires manual configuration before it can become operational"
+    ],
+    "answer": 1,
+    "explanation": "The key distinction is data synchronization: a Mirror Site replicates data in REAL-TIME (synchronous replication, RTO ≈ 0, RPO ≈ 0), while a Hot Site is fully configured and ready but may have a data lag depending on backup frequency. Both are always online — eliminating option A. Hot Sites are NOT shared (that's a Warm/Cold Site arrangement) — eliminating C. Mirror Sites are immediately operational, not requiring manual configuration — eliminating D. Mirror Site = most expensive, lowest RTO/RPO; Hot Site = expensive but may tolerate minutes/hours of data lag."
+  }
+]

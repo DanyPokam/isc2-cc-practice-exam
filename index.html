@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISC2 CC Practice Exam</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="app-header">
+      <h1>ISC2 CC Practice Exam</h1>
+      <p>Certified in Cybersecurity — Interactive Training</p>
+    </header>
+
+    <!-- ══════════════════════════════════════════
+         VIEW 1 : HOME
+    ══════════════════════════════════════════════ -->
+    <div id="view-home" class="view active">
+
+      <!-- TOP BLOCK : Test Configuration -->
+      <div class="card config-card">
+        <h2 class="card-title">Configure Your Test</h2>
+
+        <div class="config-section">
+          <label>Number of Questions: <strong id="question-count-display">50</strong></label>
+          <div class="slider-row">
+            <input type="range" id="question-count" min="5" max="167" value="50" step="5">
+          </div>
+        </div>
+
+        <div class="config-section">
+          <label>Time Limit (minutes): <strong id="time-limit-display">60</strong></label>
+          <div class="slider-row">
+            <input type="range" id="time-limit-slider" min="0" max="180" value="60" step="5">
+          </div>
+          <p class="hint">Set to 0 for unlimited time</p>
+        </div>
+
+        <div class="config-section">
+          <label>Quick Presets</label>
+          <div class="presets">
+            <button class="preset-btn" data-count="10" data-time="15">Flash &mdash; 10Q / 15min</button>
+            <button class="preset-btn" data-count="50" data-time="60">Standard &mdash; 50Q / 60min</button>
+            <button class="preset-btn" data-count="100" data-time="120">Full &mdash; 100Q / 120min</button>
+          </div>
+        </div>
+
+        <div class="home-actions">
+          <button class="btn btn-primary btn-lg" id="btn-start">▶ Start Test</button>
+          <button class="btn btn-secondary btn-lg" id="btn-view-history">📋 View History</button>
+        </div>
+      </div>
+
+      <!-- BOTTOM BLOCK : Study Reference -->
+      <div class="cheatsheet-block">
+        <div class="cheatsheet-block-header">
+          <h2>Study Reference</h2>
+          <p>The exam tests recognition under pressure — the same concept in 10 different phrasings. Know the patterns, spot the traps.</p>
+          <p>Build your keyword map before exam day. The concepts are not difficult. The language is.</p>
+        </div>
+
+        <!-- Cards grid -->
+        <div class="cs-grid">
+
+          <!-- KEYWORDS & TRAPS -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">🧠</span>
+              <span class="cs-title">Exam Traps</span>
+              <span class="cs-arrow">▼</span>
+            </div>
+            <div class="cs-body open">
+              <div class="trap-item"><strong>Absolute language = wrong.</strong> "Never," "always," "guarantees" → eliminate immediately.</div>
+              <div class="trap-item"><strong>Detection ≠ Prevention.</strong> IDS detects. Firewall blocks. Know the difference.</div>
+              <div class="trap-item"><strong>Root cause before action.</strong> Never clean up before identifying the attack vector.</div>
+              <div class="trap-item"><strong>Specific beats general.</strong> Whaling &gt; spear phishing when target is C-level.</div>
+              <div class="trap-item"><strong>Governance sequence.</strong> BIA → BCP/DRP → Recovery → Lessons learned.</div>
+              <div class="trap-item"><strong>Human = weakest link.</strong> Technical controls alone never compensate for lack of awareness.</div>
+            </div>
+          </div>
+
+          <!-- ATTACKS -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">⚔️</span>
+              <span class="cs-title">Attacks</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <table class="cs-table">
+                <tr><td class="kw">SSL stripping</td><td>MitM</td></tr>
+                <tr><td class="kw">ARP spoofing</td><td>MitM</td></tr>
+                <tr><td class="kw">Email → CEO</td><td>Whaling</td></tr>
+                <tr><td class="kw">Email → named person</td><td>Spear phishing</td></tr>
+                <tr><td class="kw">Phishing via SMS</td><td>Smishing</td></tr>
+                <tr><td class="kw">Disguised attachment</td><td>Trojan horse</td></tr>
+                <tr><td class="kw">Self-replicates on network</td><td>Worm</td></tr>
+                <tr><td class="kw">Hides malware presence</td><td>Rootkit</td></tr>
+                <tr><td class="kw">Persistent remote access</td><td>Backdoor</td></tr>
+                <tr><td class="kw">SYN without handshake</td><td>SYN Flood</td></tr>
+                <tr><td class="kw">DNS amplifies traffic</td><td>DNS Amplification</td></tr>
+                <tr><td class="kw">Logs manipulated</td><td>Integrity violation</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <!-- CRYPTOGRAPHY -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">🔐</span>
+              <span class="cs-title">Cryptography</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <table class="cs-table">
+                <tr><td class="kw">Signature (private key)</td><td>Auth + Integrity + Non-repudiation</td></tr>
+                <tr><td class="kw">Encryption (public key)</td><td>Confidentiality only</td></tr>
+                <tr><td class="kw">Hashing alone</td><td>Integrity only</td></tr>
+                <tr><td class="kw">Sign then encrypt</td><td>Correct order</td></tr>
+                <tr><td class="kw">Hash mismatch</td><td>File modified or corrupted</td></tr>
+                <tr><td class="kw">Bcrypt</td><td>Password storage (salted, slow)</td></tr>
+                <tr><td class="kw">Base64</td><td>Encoding — NOT encryption</td></tr>
+                <tr><td class="kw">IPsec</td><td>Encrypted tunnels — Layer 3</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <!-- FRAMEWORKS -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">📄</span>
+              <span class="cs-title">Frameworks & Docs</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <table class="cs-table">
+                <tr><td class="kw">Policy</td><td>WHAT — mandatory</td></tr>
+                <tr><td class="kw">Standard</td><td>HOW MUCH — mandatory</td></tr>
+                <tr><td class="kw">Procedure</td><td>HOW — mandatory</td></tr>
+                <tr><td class="kw">Guideline</td><td>Suggestions — optional</td></tr>
+                <tr><td class="kw">SLA</td><td>Metrics + penalties (binding)</td></tr>
+                <tr><td class="kw">MOU / MOA</td><td>Mutual agreement (not binding)</td></tr>
+                <tr><td class="kw">NDA</td><td>Confidentiality only (binding)</td></tr>
+                <tr><td class="kw">BIA</td><td>Identifies critical functions → RTO/RPO</td></tr>
+                <tr><td class="kw">BCP</td><td>Maintains ops DURING disruption</td></tr>
+                <tr><td class="kw">DRP</td><td>Restores IT AFTER disruption</td></tr>
+                <tr><td class="kw">IRP</td><td>Detect, contain, eradicate incidents</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <!-- ACCESS CONTROL -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">🔑</span>
+              <span class="cs-title">Access Control</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <table class="cs-table">
+                <tr><td class="kw">Authentication</td><td>Who are you? (first)</td></tr>
+                <tr><td class="kw">Authorization</td><td>What can you do? (second)</td></tr>
+                <tr><td class="kw">Something you know</td><td>Password, PIN</td></tr>
+                <tr><td class="kw">Something you have</td><td>Token, OTP</td></tr>
+                <tr><td class="kw">Something you are</td><td>Fingerprint, face scan</td></tr>
+                <tr><td class="kw">RBAC</td><td>Roles define permissions</td></tr>
+                <tr><td class="kw">DAC</td><td>Owner grants permissions</td></tr>
+                <tr><td class="kw">MAC</td><td>System enforces via labels</td></tr>
+                <tr><td class="kw">Least Privilege</td><td>Minimum access — always</td></tr>
+                <tr><td class="kw">Segregation of Duties</td><td>Two people for critical functions</td></tr>
+                <tr><td class="kw">Privilege Creep</td><td>Excess access after role change → revoke</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <!-- NETWORK -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">🌐</span>
+              <span class="cs-title">Network & Firewall</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <table class="cs-table">
+                <tr><td class="kw">Stateless firewall</td><td>Each packet evaluated in isolation</td></tr>
+                <tr><td class="kw">Stateful firewall</td><td>Tracks connection state</td></tr>
+                <tr><td class="kw">NIDS</td><td>Monitors network — detects only</td></tr>
+                <tr><td class="kw">HIDS</td><td>Monitors a host (logs, file integrity)</td></tr>
+                <tr><td class="kw">IPS</td><td>Detects AND blocks actively</td></tr>
+                <tr><td class="kw">Anomaly-based</td><td>Baseline deviation → catches zero-day</td></tr>
+                <tr><td class="kw">Signature-based</td><td>Known patterns only</td></tr>
+                <tr><td class="kw">False Positive</td><td>Legit traffic blocked → refine rules</td></tr>
+                <tr><td class="kw">False Negative</td><td>Threat missed → highest risk</td></tr>
+                <tr><td class="kw">NAC</td><td>Controls which devices join the network</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <!-- PORTS -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">🔢</span>
+              <span class="cs-title">Key Ports</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <div class="ports-grid">
+                <div class="port-item"><span class="port-num">22</span><span class="port-name">SSH</span></div>
+                <div class="port-item"><span class="port-num">23</span><span class="port-name">Telnet ⚠️</span></div>
+                <div class="port-item"><span class="port-num">25</span><span class="port-name">SMTP</span></div>
+                <div class="port-item"><span class="port-num">80</span><span class="port-name">HTTP</span></div>
+                <div class="port-item"><span class="port-num">110</span><span class="port-name">POP3</span></div>
+                <div class="port-item"><span class="port-num">143</span><span class="port-name">IMAP</span></div>
+                <div class="port-item"><span class="port-num">443</span><span class="port-name">HTTPS</span></div>
+                <div class="port-item"><span class="port-num">1433</span><span class="port-name">SQL Server</span></div>
+                <div class="port-item"><span class="port-num">3306</span><span class="port-name">MySQL</span></div>
+                <div class="port-item"><span class="port-num">3389</span><span class="port-name">RDP</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- OSI MODEL -->
+          <div class="cs-card">
+            <div class="cs-card-header" onclick="toggleCS(this)">
+              <span class="cs-icon">📡</span>
+              <span class="cs-title">OSI Model</span>
+              <span class="cs-arrow">▶</span>
+            </div>
+            <div class="cs-body">
+              <table class="cs-table">
+                <tr><td class="kw">Layer 1</td><td>Physical — bits, cables</td></tr>
+                <tr><td class="kw">Layer 2</td><td>Data Link — frames, MAC, switches</td></tr>
+                <tr><td class="kw">Layer 3</td><td>Network — packets, IP, routing</td></tr>
+                <tr><td class="kw">Layer 4</td><td>Transport — segments, TCP/UDP, ports</td></tr>
+                <tr><td class="kw">Layer 5</td><td>Session — sessions, NetBIOS</td></tr>
+                <tr><td class="kw">Layer 6</td><td>Presentation — encryption, TLS, format</td></tr>
+                <tr><td class="kw">Layer 7</td><td>Application — HTTP, DNS, SMTP</td></tr>
+              </table>
+            </div>
+          </div>
+
+        </div><!-- fin cs-grid -->
+      </div><!-- fin cheatsheet-block -->
+    </div><!-- fin view-home -->
+
+    <!-- ══════════════════════════════════════════
+         VIEW 2 : QUIZ
+    ══════════════════════════════════════════════ -->
+    <div id="view-quiz" class="view">
+      <div class="quiz-header">
+        <div class="timer" id="timer">--:--</div>
+        <div class="progress-text" id="progress">1 / 50</div>
+        <button class="btn btn-danger btn-sm" id="btn-submit-test">Submit Test</button>
+      </div>
+
+      <div class="question-card">
+        <div class="question-number" id="question-number">Question 1</div>
+        <div class="question-text" id="question-text"></div>
+        <div class="options-list" id="options-list"></div>
+      </div>
+
+      <div class="quiz-footer">
+        <div class="nav-btns">
+          <button class="btn btn-secondary btn-sm" id="btn-prev">← Prev</button>
+          <button class="btn btn-secondary btn-sm" id="btn-next">Next →</button>
+        </div>
+        <button class="btn btn-secondary btn-sm flag-btn" id="btn-flag">🚩 Flag</button>
+      </div>
+
+      <div class="navigator">
+        <h3>Question Navigator</h3>
+        <div class="nav-grid" id="nav-grid"></div>
+        <div class="nav-legend">
+          <span><span class="legend-dot gray"></span> Unanswered</span>
+          <span><span class="legend-dot blue"></span> Answered</span>
+          <span><span class="legend-dot orange"></span> Flagged</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         VIEW 3 : RESULTS
+    ══════════════════════════════════════════════ -->
+    <div id="view-results" class="view">
+      <div class="card score-display">
+        <div>
+          <span class="score-number" id="result-score">— / —</span>
+          <span class="score-percentage" id="result-percentage">(—%)</span>
+        </div>
+        <div class="badge" id="result-badge">—</div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card correct">
+          <div class="stat-value" id="stat-correct">0</div>
+          <div class="stat-label">Correct</div>
+        </div>
+        <div class="stat-card incorrect">
+          <div class="stat-value" id="stat-incorrect">0</div>
+          <div class="stat-label">Incorrect</div>
+        </div>
+        <div class="stat-card unanswered">
+          <div class="stat-value" id="stat-unanswered">0</div>
+          <div class="stat-label">Unanswered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-time">0:00</div>
+          <div class="stat-label">Time Taken</div>
+        </div>
+      </div>
+
+      <div class="results-actions">
+        <button class="btn btn-primary btn-lg" id="btn-new-test">New Test</button>
+        <button class="btn btn-secondary btn-lg" id="btn-results-history">View History</button>
+      </div>
+
+      <div class="review-section">
+        <h2>Question Review</h2>
+        <div id="review-list"></div>
+        <div class="results-actions" style="margin-top: 2rem;">
+          <button class="btn btn-primary btn-lg" id="btn-new-test-bottom">▶ New Test</button>
+          <button class="btn btn-secondary btn-lg" id="btn-results-history-bottom">📋 View History</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         VIEW 4 : HISTORY
+    ══════════════════════════════════════════════ -->
+    <div id="view-history" class="view">
+      <div class="history-header">
+        <h2>Test History</h2>
+        <div>
+          <button class="btn btn-secondary btn-sm" id="btn-history-home">← Back</button>
+          <button class="btn btn-danger btn-sm" id="btn-clear-history">Clear All</button>
+        </div>
+      </div>
+      <div id="history-list"></div>
+    </div>
+
+  </div><!-- fin .container -->
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <h3 id="modal-title">Confirm</h3>
+      <p id="modal-message">Are you sure?</p>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="modal-cancel">Cancel</button>
+        <button class="btn btn-primary" id="modal-confirm">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <input type="hidden" id="time-limit" value="60">
+
+  <script>
+    // Accordéon
+    function toggleCS(header) {
+      const body  = header.nextElementSibling;
+      const arrow = header.querySelector('.cs-arrow');
+      const isOpen = body.classList.contains('open');
+      body.classList.toggle('open', !isOpen);
+      arrow.textContent = isOpen ? '▶' : '▼';
+    }
+
+    // Sliders
+    const qSlider  = document.getElementById('question-count');
+    const qDisplay = document.getElementById('question-count-display');
+    const tSlider  = document.getElementById('time-limit-slider');
+    const tDisplay = document.getElementById('time-limit-display');
+    const tHidden  = document.getElementById('time-limit');
+
+    if (qSlider) qSlider.addEventListener('input', () => qDisplay.textContent = qSlider.value);
+    if (tSlider) tSlider.addEventListener('input', () => {
+      tDisplay.textContent = tSlider.value;
+      if (tHidden) tHidden.value = tSlider.value;
+    });
+
+    // Presets
+    document.querySelectorAll('.preset-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        qSlider.value = btn.dataset.count;
+        qDisplay.textContent = btn.dataset.count;
+        tSlider.value = btn.dataset.time;
+        tDisplay.textContent = btn.dataset.time;
+        if (tHidden) tHidden.value = btn.dataset.time;
+      });
+    });
+  </script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
