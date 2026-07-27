@@ -1,0 +1,14 @@
+# Dépendances npm
+node_modules/
+
+# Fichiers système macOS
+.DS_Store
+
+# Fichiers système Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# VS Code (optionnel — certains préfèrent le garder)
+.vscode/
